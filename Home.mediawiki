@@ -25,11 +25,9 @@ File:images/workflow-prottrace.v1.png||Workflow of the protTrace analysis distin
 ProtTrace comes along with the requirements for some [[#Accessory software]] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [https://bioconda.github.io/ BIOCONDA] channel of the [https://anaconda.org/anaconda/conda Conda] package manager, so installation on Linux and on MacOS is straightforward.
 
 ==== Operating system ====
-
 ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS.
 
 ==== Programming languages ====
-
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
 * Python v2.7.13 or higher. '''''Note, ProtTrace will not run under Python 3'''''
 ** Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
@@ -39,8 +37,8 @@ The ProtTrace package contains scripts written in different languages. In order 
 ** LWP::Simple
 * Java v1.7 or higher
 * R v3 or higher
-
 ==== Accessory software ====
+
 {| class=wikitable
 ! Program name 
 ! Version 
@@ -80,7 +78,6 @@ The ProtTrace package contains scripts written in different languages. In order 
 |-
 |}
 === Installation ===
-
 ==== Setting up the environment ====
 
 Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [:projects:prottrace:environment LINK] for a detailed instruction of how to set up the environment using the  [https://conda.io/docs/ Conda]  package management system.
@@ -135,7 +132,7 @@ protTrace requires, by default, orthologous groups assigned by  [https://omabrow
 
 for this purpose. '''Note:''' The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the ''used_files''  directory.
 
-===== Configuration =====
+=== Configuration ====
 
 For running protTrace, you will have to configure the individual run parameters that are then passed on to the program via the config file. For creating an initial config file, run the script
 
@@ -167,7 +164,7 @@ The script will then guide you through the update procedure.
 
 **[[:projects:prottrace:options:configure|See the following code as an example]]**
 
-===== Testing protTrace =====
+=== Testing protTrace ===
 
 Once you have completed all installation steps and did run the configuration script ''create_conf.pl''  you should be ready to go. We have provided two example files in the directory toy_example with which you can test your protTrace installation.
 
@@ -197,7 +194,7 @@ Optionall, you can start protTrace using a protein sequence in FASTA format as t
 
 Click {{:projects:prottrace:test.fa.output.pdf|HERE}}  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
 
-===== Overview of the protTrace output =====
+=== Overview of the protTrace output ===
 {| class=wikitable
 ! style="text-align:left;"|Task
 !Filename
