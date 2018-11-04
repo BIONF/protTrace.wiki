@@ -1,4 +1,7 @@
 # ProtTrace - Manual
+## Table of Contents
+  * [Synopsis](#Synopsis)
+  * [System Requirements](#System_Requirements)
 ## Synopsis
 ProtTrace is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. By doing so, it helps to differentiate between the true absence of an ortholog in a given species, and its non-detection due to a limited search sensitivity. Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
 1. Compilation of an orthologous group for the seed protein
@@ -25,24 +28,24 @@ The information flow through the program is shown in Figure 1. A high resolution
 
 Click :projects:prottrace#overview_of_the_prottrace_output HERE to obtain further information about the various output files.
 
-## System_Requirements
+## System Requirements
 
 ProtTrace comes along with the requirements for some Accessory Software(https://github.com/BIONF/protTrace/wiki#accessory_software) that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [BIOCONDA](https://bioconda.github.io/|) channel of the [Conda](https://anaconda.org/anaconda/conda) package manager, so installation on Linux and on MacOS is straightforward.
 
-## Operating_System
+## Operating System
 ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS.
 
-### Programming_Languages
+### Programming Languages
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
 1. Python v2.7.13 or higher. **Note, ProtTrace will not run under Python 3**
-* Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
+  * Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
 2. Perl v5 or higher including the following modules
-* Getopt::Long
-* List::Util
-* LWP::Simple
+  * Getopt::Long
+  * List::Util
+  * LWP::Simple
 3. Java v1.7 or higher
 4. R v3 or higher
-### Accessory_Software
+### Accessory Software
 
 | Program name | Version | Description | Mandatory | BioConda |
 |------------- | ------- | ----------- | --------- | -------- |
@@ -53,11 +56,11 @@ The ProtTrace package contains scripts written in different languages. In order 
 |[HaMStR OneSeq](https://github.com/BIONF/hamstr)|v1 or higher|targeted ortholog search|no|no|
 
 ## Installation
-### Environment
+### Setting up the Environment
 
 Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [:projects:prottrace:environment LINK] for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system.
 
-### protTrace
+### Installing protTrace
 
 Use the following steps to create a standard instance of *protTrace*  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
 1. Change to a directory where you want the ProtTrace package to be installed
@@ -69,7 +72,7 @@ Use the following steps to create a standard instance of *protTrace*  on your co
 
 This installs all the programs in the directory from which you issued the command.
 
-### Testing
+### Testing the Installation
 
 Change to the *protTrace*  directory and run the script *create_conf.pl*. This will test for the existence of all software dependencies, and optionally can download the necessary data from the [OMA web pages](https://omabrowser.org) and from  [Pfam](https://pfam.xfam.org)
 
@@ -95,7 +98,7 @@ The script will perform the following steps:
 
 If all tests succeeded, protTrace will be ready to run. In case, a problem occurs, it will be printed to the screen. On top of this, a log file will be generated.
 
-### Accessory_Data
+### Downloading Accessory Data
 
 protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [Fasta](https://en.wikipedia.org/wiki/FASTA) format, and the [Pfam database](https://pfam.xfam.org).
 * If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
@@ -107,7 +110,7 @@ protTrace requires, by default, orthologous groups assigned by  [https://omabrow
 
 for this purpose. **Note:** The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the *used_files*  directory.
 
-## Configuration
+## The configuration script
 
 For running protTrace, you will have to configure the individual run parameters that are then passed on to the program via the config file. For creating an initial config file, run the script
 
@@ -139,11 +142,11 @@ The script will then guide you through the update procedure.
 
 **[[:projects:prottrace:options:configure|See the following code as an example]]**
 
-## Testing 
+## Test Run 
 
 Once you have completed all installation steps and did run the configuration script *create_conf.pl*  you should be ready to go. We have provided two example files in the directory toy_example with which you can test your protTrace installation.
 
-### OMA_Ids
+### OMA Id as Input
 
 The most convenient way of starting a protTrace analysis is to provide the program an OMA sequence id. The file test.id contains the OMA id [YEAST05874](https://omabrowser.org/oma/info/YEAST05874/). To start a traceability analysis with this sequence, run protTrace as following:
 
@@ -156,7 +159,7 @@ The most convenient way of starting a protTrace analysis is to provide the progr
 
 Click [HERE](images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
 
-### Protein_Sequence
+### Protein Sequence as Input
 
 Optionally, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
 
@@ -169,7 +172,7 @@ Optionally, you can start protTrace using a protein sequence in FASTA format as 
 
 Click [HERE](images/test.fa.output.pdf)  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
 
-## protTrace_Output
+## protTrace Output
 The followign table provides information about the main output files of the protTrace run using YEAST05874 as the seed protein. Meta-results, such as Blast libraries, and protein set collections for the YEAST, which are generated in the course of the analysis are not listed. The links open up the result files as PDF.
 
 | Task | Filename | Description |
