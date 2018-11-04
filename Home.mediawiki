@@ -132,7 +132,7 @@ protTrace requires, by default, orthologous groups assigned by  [https://omabrow
 
 for this purpose. '''Note:''' The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the ''used_files''  directory.
 
-=== Configuration ====
+=== Configuration ===
 
 For running protTrace, you will have to configure the individual run parameters that are then passed on to the program via the config file. For creating an initial config file, run the script
 
