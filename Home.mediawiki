@@ -31,7 +31,7 @@ ProtTrace is written in Java and runs platform-independent. However, some access
 ==== Programming languages ====
 
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
-* Python v2.7.13 or higher. ''''Note, ProtTrace will not run under Python 3''''
+* Python v2.7.13 or higher. '''''Note, ProtTrace will not run under Python 3'''''
 ** Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
 * Perl v5 or higher including the following modules
 ** Getopt::Long
@@ -48,11 +48,11 @@ The ProtTrace package contains scripts written in different languages. In order 
 ! Mandatory 
 ! BioConda
 |-
-|[https://mafft.cbrc.jp/alignment/software/ MAFFT]]
+|[https://mafft.cbrc.jp/alignment/software/ MAFFT]
 |v6 or higher
 |Multiple Sequence alignment
 |yes
-|[https://bioconda.github.io/recipes/mafft/README.html yes]]
+|[https://bioconda.github.io/recipes/mafft/README.html yes]
 |-
 |[https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download Blast]
 |v2.7 or higher
@@ -66,7 +66,7 @@ The ProtTrace package contains scripts written in different languages. In order 
 |yes
 |[https://bioconda.github.io/recipes/hmmer/README.html yes]
 |-
-|[http://www.iqtree.org/ IQTREE]]
+|[http://www.iqtree.org/ IQTREE]
 |1.6.7.1 or higher
 |Phylogenetic tree reconstruction
 |yes
@@ -118,8 +118,8 @@ The script will perform the following steps:
 # Check for the software dependencies. If you installed a software in a non-standard path, you can enter the corresponding path interactively.
 # Update all paths in the config file prog.config
 # offers you the option to set run parameters interactively
-# print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script ''create_conf.pl'' from, and it will have the name you provided in the comman call using the option ''''-name''''.
-# download orthologous group assignment from the OMA database together with the corresponding sequences (option ''''-oma''''). In addition, the Pfam-A database will be downloaded (option -Pfam). The data will be placed into the directory ''protTrace/used_files'', and the corresponding paths in the config file.
+# print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script ''create_conf.pl'' from, and it will have the name you provided in the comman call using the option '''''-name'''''.
+# download orthologous group assignment from the OMA database together with the corresponding sequences (option '''''-oma'''''). In addition, the Pfam-A database will be downloaded (option -Pfam). The data will be placed into the directory ''protTrace/used_files'', and the corresponding paths in the config file.
 
 If all tests succeeded, protTrace will be ready to run. In case, a problem occurs, it will be printed to the screen. On top of this, a log file will be generated.
 
@@ -133,7 +133,7 @@ protTrace requires, by default, orthologous groups assigned by  [https://omabrow
 -getPfam -getOma
 </code>
 
-for this purpose. **Note:**  The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the ''used_files''  directory.
+for this purpose. '''Note:''' The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the ''used_files''  directory.
 
 ===== Configuration =====
 
@@ -143,7 +143,7 @@ For running protTrace, you will have to configure the individual run parameters 
 create_config.pl
 </code>
 
-which is provided in the ''bin''  directory of the protTrace distribution. For modifying an existing config file, simply provide the name of the existing file and add the option ''''-update''''.
+which is provided in the ''bin''  directory of the protTrace distribution. For modifying an existing config file, simply provide the name of the existing file and add the option '''''-update'''''.
 
 <code>
 create_conf.pl -name=YourConfigFile -update
@@ -161,7 +161,7 @@ The script will then guide you through the update procedure.
 ** [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
 # You can select one to several of the main classes, by
 ** providing the corresponding numbers, each separated by a comma
-** providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. **Note:**  If you selected more than one main parameter class, the script will ask you first **for each**  class which parameters you want to set.
+** providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. '''Note:'''  If you selected more than one main parameter class, the script will ask you first '''for each'''  class which parameters you want to set.
 # As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
 # Once all parameters have been set, the config file will be saved and is ready to use.
 
@@ -175,8 +175,8 @@ Once you have completed all installation steps and did run the configuration scr
 
 The most convenient way of starting a protTrace analysis is to provide the program an OMA sequence id. The file test.id contains the OMA id [[https://omabrowser.org/oma/info/YEAST05874/|YEAST05874]]. To start a traceability analysis with this sequence, run protTrace as following:
 
-# check in your protTrace config file that the parameter ''''species''''  is set to ''''YEAST'''' . For the next step, we assume that a config file ''''prot.config''''  is located in the directory ''''toy_example'''' . 
-# change into the directory **//toy_example//**  and run protTrace by issuing the following command
+# check in your protTrace config file that the parameter '''''species'''''  is set to '''''YEAST''''' . For the next step, we assume that a config file '''''prot.config'''''  is located in the directory '''''toy_example''''' . 
+# change into the directory '''''toy_example'''''  and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -i test.id -c prot.config
@@ -188,8 +188,8 @@ Click {{:projects:prottrace:test.id.output.pdf|HERE}}  to access a summary of th
 
 Optionall, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
 
-# check in your protTrace config file that the parameter ''''species''''  is set to ''''HUMAN''''. For the next step, we assume that a config file ''''prot2.config''''  is located in the directory ''''toy_example''''.
-# change into the directory ''''toy_example''''  and run protTrace by issuing the following command
+# check in your protTrace config file that the parameter '''''species'''''  is set to '''''HUMAN'''''. For the next step, we assume that a config file '''''prot2.config'''''  is located in the directory '''''toy_example'''''.
+# change into the directory '''''toy_example''''' and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -f test.fasta -c prot2.config
