@@ -3,11 +3,10 @@ We assume that you are reasonably familiar with using command lines in a termina
 
 ## Installation of the Conda package management system
 
-When you visit the [Conda website](https://docs.anaconda.com/anaconda/install/) you will be presented with an easy-to-follow guideline of how to install the Conda package manager (Figure 1)
+When you visit the [Conda website](https://docs.anaconda.com/anaconda/install/) you will be presented with an easy-to-follow guideline of how to install the Conda package manager.
 
-[[images/Anaconda.png|test]]
+![alt text](images/Anaconda.png "The Anaconda installation page")
 
-**Figure 1 - The Anaconda installation page**
 
 Click on the appropriate link that matches your operation system. This will bring you to a page from which you can select a graphical installer (Figure 2).
 
