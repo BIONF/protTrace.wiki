@@ -27,7 +27,7 @@ Click :projects:prottrace#overview_of_the_prottrace_output HERE to obtain furthe
 
 ## System_Requirements
 
-ProtTrace comes along with the requirements for some [[#Accessory_Software]] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [BIOCONDA](https://bioconda.github.io/|) channel of the [Conda](https://anaconda.org/anaconda/conda) package manager, so installation on Linux and on MacOS is straightforward.
+ProtTrace comes along with the requirements for some Accessory Software(https://github.com/BIONF/protTrace/wiki#accessory_software) that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [BIOCONDA](https://bioconda.github.io/|) channel of the [Conda](https://anaconda.org/anaconda/conda) package manager, so installation on Linux and on MacOS is straightforward.
 
 ## Operating_System
 ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS.
@@ -47,7 +47,7 @@ The ProtTrace package contains scripts written in different languages. In order 
 | Program name | Version | Description | Mandatory | BioConda |
 |------------- | ------- | ----------- | --------- | -------- |
 |[MAFFT](https://mafft.cbrc.jp/alignment/software/) |v6 or higher|Multiple Sequence alignment|yes|[yes](https://bioconda.github.io/recipes/mafft/README.html)|
-|[NCBI Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download Blast)|v2.7 or higher|Sequence similarity based search|yes|[yes](https://bioconda.github.io/recipes/blast/README.html)|
+|[NCBI Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download)|v2.7 or higher|Sequence similarity based search|yes|[yes](https://bioconda.github.io/recipes/blast/README.html)|
 |[HMMER](http://hmmer.org/)|3.2 or higher|Sequence similarity based search using Hidden Markov Mode|yes|[yes](https://bioconda.github.io/recipes/hmmer/README.html)|
 |[IQTREE](http://www.iqtree.org/)|1.6.7.1 or higher|Phylogenetic tree reconstruction|yes|[yes](https://anaconda.org/bioconda/iqtree)|
 |[HaMStR OneSeq](https://github.com/BIONF/hamstr)|v1 or higher|targeted ortholog search|no|no|
@@ -170,24 +170,22 @@ Optionally, you can start protTrace using a protein sequence in FASTA format as 
 Click [HERE](images/test.fa.output.pdf)  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
 
 ## protTrace_Output
+The followign table provides information about the main output files of the protTrace run using YEAST05874 as the seed protein. Meta-results, such as Blast libraries, and protein set collections for the YEAST, which are generated in the course of the analysis are not listed. The links open up the result files as PDF.
 
 | Task | Filename | Description |
 | ---- | -------- | ----------- |
 |Pfam domain annotation |[YEAST05874.hmm](images/YEAST05874.hmm.pdf) |File containing the hmmscan output for the seed sequence|
-|Ortholog identification|{{:projects:ogids_yeast05874.pdf|ogIds_YEAST05874.txt}}|Members of the OMA ortholog group the seed protein is part of|
-| |{{:projects:ogseqs_yeast05874.fa.pdf|ogSeqs_YEAST05874.fa}}|Amino acid sequences for the OMA ortholog group|
-| MSA of orthologous sequences|{{:projects:prottrace:ogseqs_yeast05874.phy.pdf|ogSeqs_YEAST05874.phy}}|MAFFT-linsi alignment of the orthologous sequences|
-| Phylogeny reconstruction|{{:projects:ogseqs_yeast05874.phy.iqtree.pdf|ogSeqs_YEAST05874.phy.iqtree}}|ML tree reconstruction of the orthologous sequence|
-| Pairwise distance computation|{{:projects:ogseqs_yeast05874.phy.mldist.pdf|ogSeqs_YEAST05874.phy.mldist}}|Computation of the pairwise ML distances between the orthologs|
-| Scaling factor|{{:projects:prottrace:scale_yeast05874.pdf|scale_YEAST05874}}|Compare pairwise distances between sequences to pairwise distances of species|
-| Indel rate|{{:projects:indel_yeast05874.pdf|indel_YEAST05874}}|Rate and shape parameter of the geometric indel distribution|
-| Decay analysis|{{:projects:prottrace:full_decay_results_yeast05874.pdf|full_decay_results_YEAST05874.txt}}|Results of the simulation procedure|
-| |{{:projects:prottrace:decay_summary_yeast05874.pdf|decay_summary_YEAST05874.txt}}|Summary of decay analysis over 100 repetitions|
-| |{{:projects:prottrace:decay_summary_yeast05874.txt.pdf|decay_summary_YEAST05874.txt.pdf}}|Graphical display of the traceability curve|
-| |{{:projects:prottrace:trace_results_yeast05874.pdf|trace_results_YEAST05874.txt}} |This file contains traceabilities for every reference taxon listed in your Xref_mapping_file (species_tree_maping.txt). The third column in the file gives the traceabilities values|
-| Visualization|{{:projects:prottrace:nexus_yeast05874_edit.nexus.pdf|nexus_YEAST05874_edit.nexus.pdf}}|Display of the traceability results on the taxonomy tree. The traceability index (TI) of the seed protein in the respective species is color coded from green, representing high a high TI, to yellow, representing intermediate TI, and finally to red, representing a low TI|
-| |{{:projects:prottrace:yeast05874_phylomatrix.pdf|YEAST05874_phyloMatrix.txt}} |Tabular output of the traceability analysis for upload and visualization in PhyloProfile|
-
-Main output files of the protTrace run using YEAST05874 as the seed protein. Meta-results, such as Blast libraries, and protein set collections for the YEAST, which are generated in the course of the analysis are not listed.
-
+|Ortholog identification|[ogIds_YEAST05874.txt](images/ogids_YEAST05874.pdf)|Members of the OMA ortholog group the seed protein belongs to|
+| |[ogSeqs_YEAST05874.fa](/images/ogseqs_YEAST05874.fa.pdf)|Amino acid sequences for the OMA ortholog group|
+| MSA of orthologous sequences|[ogSeqs_YEAST05874.phy](/images/ogSeqs_YEAST05874.phy)|MAFFT-linsi alignment of the orthologous sequences|
+| Phylogeny reconstruction|[ogSeqs_YEAST05874.phy.iqtree](/images/ogSeqs_YEAST05874.phy.iqtree)|ML tree reconstruction of the orthologous sequence|
+| Pairwise distance computation|[ogSeqs_YEAST05874.phy.mldist](/images/ogSeqs_YEAST05874.phy.mldist)|Computation of the pairwise ML distances between the orthologs|
+| Scaling factor|[scale_YEAST05874](/images/scale_YEAST05874.pdf)|Compare pairwise distances between sequences to pairwise distances of species|
+| Indel rate|[indel_YEAST05874](/images/indel_YEAST05874.pdf)|Rate and shape parameter of the geometric indel distribution|
+| Decay analysis|[full_decay_results_YEAST05874.txt](/images/full_decay_results_YEAST05874.pdf)|Results of the simulation procedure|
+| |[decay_summary_YEAST05874.txt](/images/decay_summary_YEAST05874.pdf)|Summary of decay analysis over 100 repetitions|
+| |[decay_summary_YEAST05874.txt.pdf](/images/decay_summary_YEAST05874.txt.pdf)|Graphical display of the traceability curve|
+| |[trace_results_YEAST05874.txt](/images/trace_results_YEAST05874.pdf)|This file contains traceabilities for every reference taxon listed in your Xref_mapping_file (species_tree_maping.txt). The third column in the file gives the traceabilities values|
+| Visualization|[nexus_YEAST05874_edit.nexus.pdf](/images/nexus_YEAST05874_edit.nexus.pdf)|Display of the traceability results on the taxonomy tree. The traceability index (TI) of the seed protein in the respective species is color coded from green, representing high a high TI, to yellow, representing intermediate TI, and finally to red, representing a low TI|
+| |[YEAST05874_phyloMatrix.txt](/images/YEAST05874_phyloMatrix.pdf)|Tabular output of the traceability analysis for upload and visualization in PhyloProfile|
 
