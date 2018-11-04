@@ -19,8 +19,8 @@
 ## Synopsis
 ProtTrace is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. By doing so, it helps to differentiate between the true absence of an ortholog in a given species, and its non-detection due to a limited search sensitivity. Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
   1. Compilation of an orthologous group for the seed protein
-    1. Standard: Querying existing ortholog collections (we use [OMA groups](https://omabrowser.org/oma/home/) as a default)
-    1. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [HaMStR OneSeq](https://github.com/BIONF/HaMStR) 
+     1. Standard: Querying existing ortholog collections (we use [OMA groups](https://omabrowser.org/oma/home/) as a default)
+     1. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [HaMStR OneSeq](https://github.com/BIONF/HaMStR) 
   1. Search for [Pfam domains](http://pfam.xfam.org/)  in the seed protein's sequence. This analysis requires a local installation of the [Pfam database](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/), and of the [HMMER package](http://hmmer.org/download.html). **Note**, his information is later used for inferring [position-specific constraints on the evolutionary process](https://www.ncbi.nlm.nih.gov/pubmed/22383532).
   1. Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [IQ-TREE](http://www.iqtree.org/) to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
     1. Rate of insertions and deletions
