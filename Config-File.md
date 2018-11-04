@@ -45,9 +45,10 @@ The following parameters are the main switches controlling the first step in the
 ### Advanced Preprocessing
 With the help of the following options you can fine-tune the behaviour of protTrace during the preprocessing step.
   * **run_hamstr** [YES|NO] - Default NO
-    * set to 'YES' when you want to extend the pre-computed orthologous groups with HaMStR. Requires a fully functional installation of the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
+    * set to 'YES' when you want to extend the pre-computed orthologous groups with HaMStR. Requires a fully functional installation of the [HaMStR Package](https://github.com/BIONF/HaMStR). See [HERE](https://github.com/BIONF/protTrace/wiki/HaMStR-SetUp) for the an overview of how to setup HaMStR
   * **run_hamstrOneSeq** [YES|NO] - Default NO
-    * set to 'YES' when you want to use HaMStR-OneSeq for compiling the orthologous group for the seed protein on the fly instead of using pre-computed orthologous groups. Requires a fully functional installation of the the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
+    * set to 'YES' when you want to use HaMStR-OneSeq for compiling the orthologous group for the seed protein on the fly instead of using pre-computed orthologous groups. Requires a fully functional installation of the the [HaMStR Package](https://github.com/BIONF/HaMStR). See [HERE](https://github.com/BIONF/protTrace/wiki/HaMStR-SetUp) for the an overview of how to setup HaMStR
+  * **run_hamstrOne for the an overview of how to setup HaMStR
   * **include_paralogs** [YES|NO] - Default NO
     * Set to 'YES' to include inparalogs in the analysis
   * **fas_score** [YES|NO] - Default NO (STILL EXPERIMENTAL)
