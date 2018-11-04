@@ -143,7 +143,7 @@ The script will then guide you through the update procedure.
   1. In brief, there are seven main parameter classes controlling different steps of the analysis:
      1. [0] - [General Options](https://github.com/BIONF/protTrace/wiki/Config-File#general-options)     
      1. [1] - [Preprocessing Settings](https://github.com/BIONF/protTrace/wiki/Config-File#basic-preprocessing)
-     1. [2] - [Advanced Preprocessing Settings](https://github.com/BIONF/protTrace/wiki/Config-File#advanced-preprocessing
+     1. [2] - [Advanced Preprocessing Settings](https://github.com/BIONF/protTrace/wiki/Config-File#advanced-preprocessing)
      1. [3] - [Scaling factors](https://github.com/BIONF/protTrace/wiki/Config-File#scaling-factor)
      1. [4] - [Indel parameter](https://github.com/BIONF/protTrace/wiki/Config-File#indel-parameter)
      1. [5] - [Traceability calculation](https://github.com/BIONF/protTrace/wiki/Config-File#traceability-calculation)
