@@ -16,7 +16,7 @@ ProtTrace is a simulation based approach to assess for a protein, the seed, over
 ## Compute the traceability curve
 # In an optional step, the traceability results can be depicted on a phylogenetic tree.
 
-The information flow through the program is shown in Figure 1. A high resolution PDF of the image is available [/images/workflow-prottrace.v1.cap.pdf] here.
+The information flow through the program is shown in Figure 1. A high resolution PDF of the image is available {{images/workflow-prottrace.v1.cap.pdf}} here.
 
 [[/images/Workflow-ProtTrace.v1.png]] 
 
