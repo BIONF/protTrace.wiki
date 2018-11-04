@@ -23,14 +23,14 @@ ProtTrace is a simulation based approach to assess for a protein, the seed, over
      1. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [HaMStR OneSeq](https://github.com/BIONF/HaMStR) 
   1. Search for [Pfam domains](http://pfam.xfam.org/)  in the seed protein's sequence. This analysis requires a local installation of the [Pfam database](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/), and of the [HMMER package](http://hmmer.org/download.html). **Note**, his information is later used for inferring [position-specific constraints on the evolutionary process](https://www.ncbi.nlm.nih.gov/pubmed/22383532).
   1. Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [IQ-TREE](http://www.iqtree.org/) to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
-    1. Rate of insertions and deletions
-    1. length distribution of insertions and deletions
-    1. Substitution rate scaling factor &kappa;
+     1. Rate of insertions and deletions
+     1. length distribution of insertions and deletions
+     1. Substitution rate scaling factor &kappa;
   1. Simulation of the seed protein with [REvolver](https://www.ncbi.nlm.nih.gov/pubmed/22383532) and determining the traceability curve
-    1. Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
-    1. Subsequent to each simulation step, the simulated sequence is used as a query in a [BlastP search](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
-    1. Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
-    1. Compute the traceability curve
+     1. Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
+     1. Subsequent to each simulation step, the simulated sequence is used as a query in a [BlastP search](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
+     1. Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
+     1. Compute the traceability curve
   1. In an optional step, the traceability results can be depicted on a phylogenetic tree.
 
 The information flow through the program is shown in Figure 1. A high resolution PDF of the image is available [HERE](images/workflow-prottrace.v1.cap.pdf).
@@ -52,11 +52,11 @@ ProtTrace is written in Java and runs platform-independent. However, some access
 ### Programming Languages
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
   1. Python v2.7.13 or higher. **Note, ProtTrace will not run under Python 3**
-    * Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
+     1. Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
   1. Perl v5 or higher including the following modules
-    * Getopt::Long
-    * List::Util
-    * LWP::Simple
+     1. Getopt::Long
+     1. List::Util
+     1. LWP::Simple
   1. Java v1.7 or higher
   1. R v3 or higher
 ### Accessory Software
@@ -141,17 +141,17 @@ create_conf.pl -name=YourConfigFile -update
 
 The script will then guide you through the update procedure. 
   1. In brief, there are seven main parameter classes controlling different steps of the analysis:
-  * [0] - [[:projects:prottrace:options:general|General Options]]
-  * [1] - [[:projects:prottrace:options:general#preprocessing|Preprocessing Settings]]
-  * [2] - [[:projects:prottrace:options:general#advanced_preprocessing|Advanced Preprocessing Settings]]
-  * [3] - [[:projects:prottrace:options:general#scaling_factor|Scaling factors]]
-  * [4] - [[:projects:prottrace:options:general#indel_parameter|Indel parameter]]
-  * [5] - [[:projects:prottrace:options:general#traceability_calculation|Traceability calculation]]
-  * [6] - [[:projects:prottrace:options:general#program_paths|Program paths]]
-  * [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
+     1. [0] - [[:projects:prottrace:options:general|General Options]     
+     1. [1] - [[:projects:prottrace:options:general#preprocessing|Preprocessing Settings]]
+     1. [2] - [[:projects:prottrace:options:general#advanced_preprocessing|Advanced Preprocessing Settings]]
+     1. [3] - [[:projects:prottrace:options:general#scaling_factor|Scaling factors]]
+     1. [4] - [[:projects:prottrace:options:general#indel_parameter|Indel parameter]]
+     1. [5] - [[:projects:prottrace:options:general#traceability_calculation|Traceability calculation]]
+     1. [6] - [[:projects:prottrace:options:general#program_paths|Program paths]]
+     1. [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
   1. You can select one to several of the main classes, by
-  * providing the corresponding numbers, each separated by a comma
-  * providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. **Note:**  If you selected more than one main parameter class, the script will ask you first **for each** class which parameters you want to set.
+     1. providing the corresponding numbers, each separated by a comma
+     1. providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. **Note:**  If you selected more than one main parameter class, the script will ask you first **for each** class which parameters you want to set.
   1. As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
   1. Once all parameters have been set, the config file will be saved and is ready to use.
 
