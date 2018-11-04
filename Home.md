@@ -40,7 +40,7 @@ The information flow through the program is shown in Figure 1. A high resolution
 **Figure 1 - Workflow of the protTrace analysis** The workflow is distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color.
 
 
-Click :projects:prottrace#overview_of_the_prottrace_output HERE to obtain further information about the various output files.
+Click [HERE](#prottrace-output) to obtain further information about the various output files.
 
 ## System Requirements
 
@@ -141,14 +141,14 @@ create_conf.pl -name=YourConfigFile -update
 
 The script will then guide you through the update procedure. 
   1. In brief, there are seven main parameter classes controlling different steps of the analysis:
-     1. [0] - [[:projects:prottrace:options:general|General Options]     
-     1. [1] - [[:projects:prottrace:options:general#preprocessing|Preprocessing Settings]]
-     1. [2] - [[:projects:prottrace:options:general#advanced_preprocessing|Advanced Preprocessing Settings]]
-     1. [3] - [[:projects:prottrace:options:general#scaling_factor|Scaling factors]]
-     1. [4] - [[:projects:prottrace:options:general#indel_parameter|Indel parameter]]
-     1. [5] - [[:projects:prottrace:options:general#traceability_calculation|Traceability calculation]]
-     1. [6] - [[:projects:prottrace:options:general#program_paths|Program paths]]
-     1. [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
+     1. [0] - [General Options](https://github.com/BIONF/protTrace/wiki/Config-File#general-options)     
+     1. [1] - [Preprocessing Settings](https://github.com/BIONF/protTrace/wiki/Config-File#basic-preprocessing)
+     1. [2] - [Advanced Preprocessing Settings](https://github.com/BIONF/protTrace/wiki/Config-File#advanced-preprocessing
+     1. [3] - [Scaling factors](https://github.com/BIONF/protTrace/wiki/Config-File#scaling-factor)
+     1. [4] - [Indel parameter](https://github.com/BIONF/protTrace/wiki/Config-File#indel-parameter)
+     1. [5] - [Traceability calculation](https://github.com/BIONF/protTrace/wiki/Config-File#traceability-calculation)
+     1. [6] - [Program paths](https://github.com/BIONF/protTrace/wiki/Config-File#program-paths)
+     1. [7] - [Paths to files](https://github.com/BIONF/protTrace/wiki/Config-File#paths-to-files)
   1. You can select one to several of the main classes, by
      1. providing the corresponding numbers, each separated by a comma
      1. providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. **Note:**  If you selected more than one main parameter class, the script will ask you first **for each** class which parameters you want to set.
