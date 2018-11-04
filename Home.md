@@ -172,7 +172,7 @@ The most convenient way of starting a protTrace analysis is to provide the progr
 ../bin/protTrace.py -i test.id -c prot.config
 </code>
 
-Click [HERE](images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
+Click [HERE](images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. The [table below](#prottrace-output) summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
 
 ### Protein Sequence as Input
 
@@ -185,7 +185,7 @@ Optionally, you can start protTrace using a protein sequence in FASTA format as 
 ../bin/protTrace.py -f test.fasta -c prot2.config
 </code>
 
-Click [HERE](images/test.fa.output.pdf)  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
+Click [HERE](images/test.fa.output.pdf)  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in the [table below](#prottrace-output).
 
 ## protTrace Output
 The followign table provides information about the main output files of the protTrace run using YEAST05874 as the seed protein. Meta-results, such as Blast libraries, and protein set collections for the YEAST, which are generated in the course of the analysis are not listed. The links open up the result files as PDF.
