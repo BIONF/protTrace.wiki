@@ -1,6 +1,14 @@
 # Table of Contents
   * [The proteTrace Configuration File](#the-prottrace-configuration-file)
      * [Genral Options](#general-options)
+  * [Preprocessing](#preprocessing)
+     * [Basic Preprocessing](#basic-preprocessing)
+     * [Advanced Preprocessing](#advanced-preprocessing)
+  * [Scaling Factor](#scaling-factor)
+  * [Indel Parameter](#indel-parameter)
+  * [Traceability calculation](#traceability-calculation)
+  * [Program paths](#program-paths)
+  * [Paths to Files](#paths-to-files)
 # The protTrace Configuration File
 For each protTrace run you need to specify a config file that controls the the protTrace workflow. The initial config file is generated when you run the generate_conf.pl script. For subsequent runs you can either edit the config file manually using any text editor, or you re-run the generat_conf.pl script using the option //-update//.
 ## General options
@@ -50,7 +58,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
   * **default_scaling_factor** [FLOAT] - Default 1.57
     * Allows you to adjust the relative substitution rate for cases where the number of orthologs does not allow the empirical inference. 
 
-## Indel parameter
+## Indel Parameter
   * **perform_msa** [YES|NO] - Default YES
     * Set to 'NO' if you plan to provide protTrace with an already existing MSA for the ortholog group. Make sure to follow the naming convention.
   * **calculate_indel** [YES|NO] - Default YES
@@ -59,7 +67,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
     * Specifies the default indel rate in case that the number of orthologs for a seed protein does not suffice to compute an empirical indel rate (<4). Default value is derived from the analysis of the Yeast gene set.
   * **default_indel_distribution** [FLOAT] - Default 0.25
     * Specifies the default shape parameter of the geometric distribution used to model the indel length distribution.
-## Traceability calculation
+## Traceability Calculation
   * **traceability_calculation** [YES|NO] - Default YES
     * set to 'NO' to omitt the traceability computation
   * **aa_substitution_matrix**  [JTT|WAG|LG|Blosum62|mtMAM|mtREV|mtART] - Default WAG
@@ -67,7 +75,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
   * **simulation_runs** [INTEGER] - Default 100
     * specifies the number of REvolver simulations 
 
-## Program paths
+## Program Paths
   * **iqtree** [PATH TO EXECUTABLE] - NONE (essential)
     * determined by create_conf.pl((works only if the program is in the default PATH)), alternatively provide the absolute path to the executable including the program name.
   * **linsi** [PATH TO EXECUTABLE] - NONE (essential)
@@ -87,7 +95,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
   * **oneseq** [PATH TO EXECUTABLE] - NONE (optional)
     * provide the absolute path to the executable including the program name.
 
-## Paths to files 
+## Paths to Files 
   * **REvolver** [REvolver.jar] - Default Path2protTrace-dir/used_files/REvolver.jar
   * **simulation_tree** [stepWiseTree.nw] - Default Path2protTrace-dir/used_files/stepWiseTree.nw
   * **decay_script** [r_nonlinear_leastsquare.R] - Default  Path2protTrace-dir/used_files/r_nonlinear_leastsquare.R
