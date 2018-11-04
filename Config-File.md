@@ -38,7 +38,7 @@ The following parameters are the main switches controlling the first step in the
   * **preprocessing** [YES|NO] - Default YES
     * specifies whether the preprocessing procedure is performed
   * **orthologs_prediction** [YES|NO] - Default YES
-    * specifies whether you want protTrace to compile orthologs to the seed protein. When choosing 'NO' you will have to specify a file with an existing orthologous group. Details about how to format the corresponding custom ortholog files are provided [[projects:prottrace:options:general:custom_orthologs|HERE]]. 
+    * specifies whether you want protTrace to compile orthologs to the seed protein. When choosing 'NO' you will have to specify a file with an existing orthologous group. Details about how to format the corresponding custom ortholog files are provided [HERE](https://github.com/BIONF/protTrace/wiki/CustomOrthologs). 
   * **search_oma_database** [YES|NO] - Default YES
     * specifies whether you want protTrace to use pre-computed orthologous groups from OMA. If set to 'NO', you will have to set the option run_hamstrOneSeq to 'YES'
 
@@ -52,7 +52,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
   * **include_paralogs** [YES|NO] - Default NO
     * Set to 'YES' to include inparalogs in the analysis
   * **fas_score** [YES|NO] - Default NO (STILL EXPERIMENTAL)
-    * Set to 'YES' to activate the computation of the feature architecture similarity between the seed protein and of its ortholog. Requires a fully functional installation of the the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
+    * Set to 'YES' to activate the computation of the feature architecture similarity between the seed protein and of its ortholog. Requires a fully functional installation of the the [HaMStR Package](https://github.com/BIONF/HaMStR). See [HERE](https://github.com/BIONF/protTrace/wiki/HaMStR-SetUp) for the an overview of how to setup HaMStR
 ## Scaling Factor
   * **calculate_scaling_factor** [YES|NO] - Default YES
     * Set to 'YES' to compute the relative substition rate of the seed protein by comparing the pairwise distances of the orthologs to the pairwise distances of the corresponding species. 
