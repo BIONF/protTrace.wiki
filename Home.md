@@ -2,6 +2,20 @@
 ## Table of Contents
   * [Synopsis](#Synopsis)
   * [System Requirements](#System_Requirements)
+    * [Operating System](#operating-system)
+    * [Programming Languages](#programming-languages)
+    * [Accessory Software](#accessory-software)
+  * [Installation](#installation)
+    * [Setting up the Environment](#setting-up-the-environment)
+    * [Installing protTrace](#installing-prottrace)
+    * [Testing the Installation](#testing-the-installation)
+    * [Accessory Data](#accessory-data)
+  * [The Configuration Script](#the-configuration-script)
+  * [Test Run](#test-run)
+    * [OMA Id as Input](#oma-id-as-input)
+    * [Protein Sequence as Input](#protein-sequence-as-input)
+  * [protTrace Output](#prottrace-output)
+    
 ## Synopsis
 ProtTrace is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. By doing so, it helps to differentiate between the true absence of an ortholog in a given species, and its non-detection due to a limited search sensitivity. Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
 1. Compilation of an orthologous group for the seed protein
@@ -98,7 +112,7 @@ The script will perform the following steps:
 
 If all tests succeeded, protTrace will be ready to run. In case, a problem occurs, it will be printed to the screen. On top of this, a log file will be generated.
 
-### Downloading Accessory Data
+### Accessory Data
 
 protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [Fasta](https://en.wikipedia.org/wiki/FASTA) format, and the [Pfam database](https://pfam.xfam.org).
 * If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
