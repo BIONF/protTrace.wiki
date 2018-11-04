@@ -35,11 +35,11 @@ ProtTrace is written in Java and runs platform-independent. However, some access
 ### Programming_Languages
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
 1. Python v2.7.13 or higher. **Note, ProtTrace will not run under Python 3**
-** Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
+* Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
 2. Perl v5 or higher including the following modules
-** Getopt::Long
-** List::Util
-** LWP::Simple
+* Getopt::Long
+* List::Util
+* LWP::Simple
 3. Java v1.7 or higher
 4. R v3 or higher
 ### Accessory_Software
@@ -47,19 +47,19 @@ The ProtTrace package contains scripts written in different languages. In order 
 | Program name | Version | Description | Mandatory | BioConda |
 |------------- | ------- | ----------- | --------- | -------- |
 |[MAFFT](https://mafft.cbrc.jp/alignment/software/) |v6 or higher|Multiple Sequence alignment|yes|[yes](https://bioconda.github.io/recipes/mafft/README.html)|
-|[https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download Blast]|v2.7 or higher|Sequence similarity based search|yes|[https://bioconda.github.io/recipes/blast/README.html yes]|
-|[http://hmmer.org/ HMMER]|3.2 or higher|Sequence similarity based search using Hidden Markov Mode|yes|[https://bioconda.github.io/recipes/hmmer/README.html yes]|
-|[http://www.iqtree.org/ IQTREE]|1.6.7.1 or higher|Phylogenetic tree reconstruction|yes|[https://anaconda.org/bioconda/iqtree yes]|
-|[https://github.com/BIONF/hamstr HaMStR-OneSeq]|v1 or higher|targeted ortholog search|no|no|
+|[NCBI Blast](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download Blast)|v2.7 or higher|Sequence similarity based search|yes|[yes](https://bioconda.github.io/recipes/blast/README.html)|
+|[HMMER](http://hmmer.org/)|3.2 or higher|Sequence similarity based search using Hidden Markov Mode|yes|[yes](https://bioconda.github.io/recipes/hmmer/README.html)|
+|[IQTREE](http://www.iqtree.org/)|1.6.7.1 or higher|Phylogenetic tree reconstruction|yes|[yes](https://anaconda.org/bioconda/iqtree)|
+|[HaMStR OneSeq](https://github.com/BIONF/hamstr)|v1 or higher|targeted ortholog search|no|no|
 
 ## Installation
 ### Environment
 
-Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [:projects:prottrace:environment LINK] for a detailed instruction of how to set up the environment using the  [https://conda.io/docs/ Conda]  package management system.
+Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [:projects:prottrace:environment LINK] for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system.
 
 ### protTrace
 
-Use the following steps to create a standard instance of ''protTrace''  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
+Use the following steps to create a standard instance of *protTrace*  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
 1. Change to a directory where you want the ProtTrace package to be installed
 2. clone the git repository by typing
 
@@ -71,9 +71,9 @@ This installs all the programs in the directory from which you issued the comman
 
 ### Testing
 
-Change to the ''protTrace''  directory and run the script ''create_conf.pl''. This will test for the existence of all software dependencies, and optionally can download the necessary data from the [https://omabrowser.org OMA web pages] and from  [https://pfam.xfam.org Pfam].
+Change to the *protTrace*  directory and run the script *create_conf.pl*. This will test for the existence of all software dependencies, and optionally can download the necessary data from the [OMA web pages](https://omabrowser.org) and from  [Pfam](https://pfam.xfam.org)
 
-To see all options for the create_config.pl script, run
+To see all options for the *create_config.pl* script, run
 
 <code>
 perl ./bin/create_config.pl -h
@@ -90,22 +90,22 @@ The script will perform the following steps:
 1. Check for the software dependencies. If you installed a software in a non-standard path, you can enter the corresponding path interactively.
 2. Update all paths in the config file prog.config
 3. offers you the option to set run parameters interactively
-4. print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script ''create_conf.pl'' from, and it will have the name you provided in the comman call using the option '''''-name'''''.
-5. download orthologous group assignment from the OMA database together with the corresponding sequences (option '''''-oma'''''). In addition, the Pfam-A database will be downloaded (option -Pfam). The data will be placed into the directory ''protTrace/used_files'', and the corresponding paths in the config file.
+4. print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script *create_conf.pl* from, and it will have the name you provided in the comman call using the option **-name**.
+5. download orthologous group assignment from the OMA database together with the corresponding sequences (option **-getOma**). In addition, the Pfam-A database will be downloaded (option **-getPfam**). The data will be placed into the directory *protTrace/used_files*, and the corresponding paths in the config file.
 
 If all tests succeeded, protTrace will be ready to run. In case, a problem occurs, it will be printed to the screen. On top of this, a log file will be generated.
 
 ### Accessory_Data
 
-protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [https://en.wikipedia.org/wiki/FASTA fasta]  format, and the [https://pfam.xfam.org Pfam database].
-* If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script ''create_conf.pl''. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
-* If you are unsure whether or not these files exist on your computer, use the configuration script ''create_conf.pl''  provided in the ''bin''  directory for downloading and reformatting the files. Use the options
+protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [Fasta](https://en.wikipedia.org/wiki/FASTA) format, and the [Pfam database](https://pfam.xfam.org).
+* If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
+* If you are unsure whether or not these files exist on your computer, use the configuration script *create_conf.pl*  provided in the *bin*  directory for downloading and reformatting the files. Use the options
 
 <code>
 -getPfam -getOma
 </code>
 
-for this purpose. '''Note:''' The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the ''used_files''  directory.
+for this purpose. **Note:** The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the *used_files*  directory.
 
 ## Configuration
 
@@ -115,7 +115,7 @@ For running protTrace, you will have to configure the individual run parameters 
 create_config.pl
 </code>
 
-which is provided in the ''bin''  directory of the protTrace distribution. For modifying an existing config file, simply provide the name of the existing file and add the option '''''-update'''''.
+which is provided in the *bin*  directory of the protTrace distribution. For modifying an existing config file, simply provide the name of the existing file and add the option **-update**.
 
 <code>
 create_conf.pl -name=YourConfigFile -update
@@ -133,7 +133,7 @@ The script will then guide you through the update procedure.
 * [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
 2. You can select one to several of the main classes, by
 * providing the corresponding numbers, each separated by a comma
-* providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. '''Note:'''  If you selected more than one main parameter class, the script will ask you first '''for each'''  class which parameters you want to set.
+* providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. **Note:**  If you selected more than one main parameter class, the script will ask you first **for each** class which parameters you want to set.
 3. As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
 4. Once all parameters have been set, the config file will be saved and is ready to use.
 
@@ -141,39 +141,39 @@ The script will then guide you through the update procedure.
 
 ## Testing 
 
-Once you have completed all installation steps and did run the configuration script ''create_conf.pl''  you should be ready to go. We have provided two example files in the directory toy_example with which you can test your protTrace installation.
+Once you have completed all installation steps and did run the configuration script *create_conf.pl*  you should be ready to go. We have provided two example files in the directory toy_example with which you can test your protTrace installation.
 
 ### OMA_Ids
 
-The most convenient way of starting a protTrace analysis is to provide the program an OMA sequence id. The file test.id contains the OMA id [[https://omabrowser.org/oma/info/YEAST05874/|YEAST05874]]. To start a traceability analysis with this sequence, run protTrace as following:
+The most convenient way of starting a protTrace analysis is to provide the program an OMA sequence id. The file test.id contains the OMA id [YEAST05874](https://omabrowser.org/oma/info/YEAST05874/). To start a traceability analysis with this sequence, run protTrace as following:
 
-1. check in your protTrace config file that the parameter '''''species'''''  is set to '''''YEAST''''' . For the next step, we assume that a config file '''''prot.config'''''  is located in the directory '''''toy_example''''' . 
-2. change into the directory '''''toy_example'''''  and run protTrace by issuing the following command
+1. check in your protTrace config file that the parameter **species**  is set to **YEAST** . For the next step, we assume that a config file **prot.config**  is located in the directory **toy_example**. 
+2. change into the directory **toy_example**  and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -i test.id -c prot.config
 </code>
 
-Click {{:projects:prottrace:test.id.output.pdf|HERE}}  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
+Click [HERE](/images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
 
 ### Protein_Sequence
 
 Optionally, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
 
-1. check in your protTrace config file that the parameter '''''species'''''  is set to '''''HUMAN'''''. For the next step, we assume that a config file '''''prot2.config'''''  is located in the directory '''''toy_example'''''.
-2. change into the directory '''''toy_example''''' and run protTrace by issuing the following command
+1. check in your protTrace config file that the parameter **species**  is set to **HUMAN**. For the next step, we assume that a config file **prot2.config**  is located in the directory **toy_example**.
+2. change into the directory **toy_example** and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -f test.fasta -c prot2.config
 </code>
 
-Click {{:projects:prottrace:test.fa.output.pdf|HERE}}  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
+Click [HERE](images/test.fa.output.pdf)  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
 
 ## protTrace_Output
 
 | Task | Filename | Description |
 | ---- | -------- | ----------- |
-|Pfam domain annotation |{{:projects:prottrace:yeast05874.hmm.pdf|YEAST05874.hmm}} |File containing the hmmscan output for the seed sequence|
+|Pfam domain annotation |[YEAST05874.hmm](images/YEAST05874.hmm.pdf) |File containing the hmmscan output for the seed sequence|
 |Ortholog identification|{{:projects:ogids_yeast05874.pdf|ogIds_YEAST05874.txt}}|Members of the OMA ortholog group the seed protein is part of|
 | |{{:projects:ogseqs_yeast05874.fa.pdf|ogSeqs_YEAST05874.fa}}|Amino acid sequences for the OMA ortholog group|
 | MSA of orthologous sequences|{{:projects:prottrace:ogseqs_yeast05874.phy.pdf|ogSeqs_YEAST05874.phy}}|MAFFT-linsi alignment of the orthologous sequences|
