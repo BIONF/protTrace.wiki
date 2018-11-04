@@ -115,7 +115,7 @@ If all tests succeeded, protTrace will be ready to run. In case, a problem occur
 ### Accessory Data
 
 protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [Fasta](https://en.wikipedia.org/wiki/FASTA) format, and the [Pfam database](https://pfam.xfam.org).
-  * If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
+  * If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [HERE](https://github.com/BIONF/protTrace/wiki/PreparingOMA) for details about downloading and preparing the OMA ortholog assignments.
   * If you are unsure whether or not these files exist on your computer, use the configuration script *create_conf.pl*  provided in the *bin*  directory for downloading and reformatting the files. Use the options
 
 <code>
