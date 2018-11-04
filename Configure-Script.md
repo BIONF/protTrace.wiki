@@ -1,5 +1,5 @@
 # Configuration example
-## Generation of a config script =====
+## Generation of a config script
 When you run protTrace for the first time, it is advisable to run the //create_conf.pl// script, which will then check all dependencies and will create a config file
 ```
 $ bin/create_conf.pl -name=prog.config
@@ -40,7 +40,7 @@ nothing to update
 ## Re-configuring protTrace
 Once you have successfully created a config file, you can later update it with the help of the //create_conf.pl// script. During the update procedure, the dependency check is omitted. This simplifies the procedure in cases where executables are not accessible via a path that is represented in the environment variable [$PATH](https//en.wikipedia.org/wiki/PATH_(variable)).
  
-<code>
+```
 $ bin/create_conf.pl -name=prog.config -update
 
 Please select from the list the groups you whish to update or enter q to quit. To use defaults, just hit enter:
@@ -75,4 +75,4 @@ Select the entries for updating or type q to quit: 8
         Current value: YES
         Enter new value or type k to keep old [YES|NO]: k
 Nothing to update, keeping old
-</code>
+```
