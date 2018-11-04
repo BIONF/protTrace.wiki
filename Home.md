@@ -18,20 +18,20 @@
     
 ## Synopsis
 ProtTrace is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. By doing so, it helps to differentiate between the true absence of an ortholog in a given species, and its non-detection due to a limited search sensitivity. Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
-1. Compilation of an orthologous group for the seed protein
-1.1. Standard: Querying existing ortholog collections (we use [OMA groups](https://omabrowser.org/oma/home/) as a default)
-1.2. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [HaMStR OneSeq](https://github.com/BIONF/HaMStR) 
-2. Search for [Pfam domains](http://pfam.xfam.org/)  in the seed protein's sequence. This analysis requires a local installation of the [Pfam database](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/), and of the [HMMER package](http://hmmer.org/download.html). **Note**, his information is later used for inferring [position-specific constraints on the evolutionary process](https://www.ncbi.nlm.nih.gov/pubmed/22383532).
-3. Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [IQ-TREE](http://www.iqtree.org/) to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
-3.1. Rate of insertions and deletions
-3.2. length distribution of insertions and deletions
-3.3. Substitution rate scaling factor &kappa;
-4. Simulation of the seed protein with [REvolver](https://www.ncbi.nlm.nih.gov/pubmed/22383532) and determining the traceability curve
-4.1. Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
-4.2. Subsequent to each simulation step, the simulated sequence is used as a query in a [BlastP search](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
-4.3. Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
-4.4 Compute the traceability curve
-5. In an optional step, the traceability results can be depicted on a phylogenetic tree.
+  1. Compilation of an orthologous group for the seed protein
+    1. Standard: Querying existing ortholog collections (we use [OMA groups](https://omabrowser.org/oma/home/) as a default)
+    1. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [HaMStR OneSeq](https://github.com/BIONF/HaMStR) 
+  1. Search for [Pfam domains](http://pfam.xfam.org/)  in the seed protein's sequence. This analysis requires a local installation of the [Pfam database](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/), and of the [HMMER package](http://hmmer.org/download.html). **Note**, his information is later used for inferring [position-specific constraints on the evolutionary process](https://www.ncbi.nlm.nih.gov/pubmed/22383532).
+  1. Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [IQ-TREE](http://www.iqtree.org/) to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
+    1. Rate of insertions and deletions
+    1. length distribution of insertions and deletions
+    1. Substitution rate scaling factor &kappa;
+  1. Simulation of the seed protein with [REvolver](https://www.ncbi.nlm.nih.gov/pubmed/22383532) and determining the traceability curve
+    1. Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
+    1. Subsequent to each simulation step, the simulated sequence is used as a query in a [BlastP search](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
+    1. Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
+    1. Compute the traceability curve
+  1. In an optional step, the traceability results can be depicted on a phylogenetic tree.
 
 The information flow through the program is shown in Figure 1. A high resolution PDF of the image is available [HERE](images/workflow-prottrace.v1.cap.pdf).
 
@@ -51,14 +51,14 @@ ProtTrace is written in Java and runs platform-independent. However, some access
 
 ### Programming Languages
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
-1. Python v2.7.13 or higher. **Note, ProtTrace will not run under Python 3**
-  * Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
-2. Perl v5 or higher including the following modules
-  * Getopt::Long
-  * List::Util
-  * LWP::Simple
-3. Java v1.7 or higher
-4. R v3 or higher
+  1. Python v2.7.13 or higher. **Note, ProtTrace will not run under Python 3**
+    * Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
+  1. Perl v5 or higher including the following modules
+    * Getopt::Long
+    * List::Util
+    * LWP::Simple
+  1. Java v1.7 or higher
+  1. R v3 or higher
 ### Accessory Software
 
 | Program name | Version | Description | Mandatory | BioConda |
@@ -77,8 +77,9 @@ Before installing protTrace, prepare the environment by installing the necessary
 ### Installing protTrace
 
 Use the following steps to create a standard instance of *protTrace*  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
-1. Change to a directory where you want the ProtTrace package to be installed
-2. clone the git repository by typing
+  1. Install all protTrace dependencies
+  1. Change to a directory where you want the ProtTrace package to be installed
+  1. clone the git repository by typing
 
 <code>
  git clone https://github.com/BIONF/protTrace.git
@@ -104,19 +105,19 @@ perl ./bin/create_config.pl -name=prog.config -getPfam -getOma
 
 The script will perform the following steps:
 
-1. Check for the software dependencies. If you installed a software in a non-standard path, you can enter the corresponding path interactively.
-2. Update all paths in the config file prog.config
-3. offers you the option to set run parameters interactively
-4. print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script *create_conf.pl* from, and it will have the name you provided in the comman call using the option **-name**.
-5. download orthologous group assignment from the OMA database together with the corresponding sequences (option **-getOma**). In addition, the Pfam-A database will be downloaded (option **-getPfam**). The data will be placed into the directory *protTrace/used_files*, and the corresponding paths in the config file.
+  1. Check for the software dependencies. If you installed a software in a non-standard path, you can enter the corresponding path interactively.
+  1. Update all paths in the config file prog.config
+  1. offers you the option to set run parameters interactively
+  1. print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script *create_conf.pl* from, and it will have the name you provided in the comman call using the option **-name**.
+  1. download orthologous group assignment from the OMA database together with the corresponding sequences (option **-getOma**). In addition, the Pfam-A database will be downloaded (option **-getPfam**). The data will be placed into the directory *protTrace/used_files*, and the corresponding paths in the config file.
 
 If all tests succeeded, protTrace will be ready to run. In case, a problem occurs, it will be printed to the screen. On top of this, a log file will be generated.
 
 ### Accessory Data
 
 protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [Fasta](https://en.wikipedia.org/wiki/FASTA) format, and the [Pfam database](https://pfam.xfam.org).
-* If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
-* If you are unsure whether or not these files exist on your computer, use the configuration script *create_conf.pl*  provided in the *bin*  directory for downloading and reformatting the files. Use the options
+  * If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
+  * If you are unsure whether or not these files exist on your computer, use the configuration script *create_conf.pl*  provided in the *bin*  directory for downloading and reformatting the files. Use the options
 
 <code>
 -getPfam -getOma
@@ -139,20 +140,20 @@ create_conf.pl -name=YourConfigFile -update
 </code>
 
 The script will then guide you through the update procedure. 
-1. In brief, there are seven main parameter classes controlling different steps of the analysis:
-* [0] - [[:projects:prottrace:options:general|General Options]]
-* [1] - [[:projects:prottrace:options:general#preprocessing|Preprocessing Settings]]
-* [2] - [[:projects:prottrace:options:general#advanced_preprocessing|Advanced Preprocessing Settings]]
-* [3] - [[:projects:prottrace:options:general#scaling_factor|Scaling factors]]
-* [4] - [[:projects:prottrace:options:general#indel_parameter|Indel parameter]]
-* [5] - [[:projects:prottrace:options:general#traceability_calculation|Traceability calculation]]
-* [6] - [[:projects:prottrace:options:general#program_paths|Program paths]]
-* [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
-2. You can select one to several of the main classes, by
-* providing the corresponding numbers, each separated by a comma
-* providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. **Note:**  If you selected more than one main parameter class, the script will ask you first **for each** class which parameters you want to set.
-3. As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
-4. Once all parameters have been set, the config file will be saved and is ready to use.
+  1. In brief, there are seven main parameter classes controlling different steps of the analysis:
+  * [0] - [[:projects:prottrace:options:general|General Options]]
+  * [1] - [[:projects:prottrace:options:general#preprocessing|Preprocessing Settings]]
+  * [2] - [[:projects:prottrace:options:general#advanced_preprocessing|Advanced Preprocessing Settings]]
+  * [3] - [[:projects:prottrace:options:general#scaling_factor|Scaling factors]]
+  * [4] - [[:projects:prottrace:options:general#indel_parameter|Indel parameter]]
+  * [5] - [[:projects:prottrace:options:general#traceability_calculation|Traceability calculation]]
+  * [6] - [[:projects:prottrace:options:general#program_paths|Program paths]]
+  * [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
+  1. You can select one to several of the main classes, by
+  * providing the corresponding numbers, each separated by a comma
+  * providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. **Note:**  If you selected more than one main parameter class, the script will ask you first **for each** class which parameters you want to set.
+  1. As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
+  1. Once all parameters have been set, the config file will be saved and is ready to use.
 
 **[[:projects:prottrace:options:configure|See the following code as an example]]**
 
@@ -164,8 +165,8 @@ Once you have completed all installation steps and did run the configuration scr
 
 The most convenient way of starting a protTrace analysis is to provide the program an OMA sequence id. The file test.id contains the OMA id [YEAST05874](https://omabrowser.org/oma/info/YEAST05874/). To start a traceability analysis with this sequence, run protTrace as following:
 
-1. check in your protTrace config file that the parameter **species**  is set to **YEAST** . For the next step, we assume that a config file **prot.config**  is located in the directory **toy_example**. 
-2. change into the directory **toy_example**  and run protTrace by issuing the following command
+  1. check in your protTrace config file that the parameter **species**  is set to **YEAST** . For the next step, we assume that a config file **prot.config**  is located in the directory **toy_example**. 
+  1. change into the directory **toy_example**  and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -i test.id -c prot.config
@@ -177,8 +178,8 @@ Click [HERE](images/test.id.output.pdf)  to access a summary of the command line
 
 Optionally, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
 
-1. check in your protTrace config file that the parameter **species**  is set to **HUMAN**. For the next step, we assume that a config file **prot2.config**  is located in the directory **toy_example**.
-2. change into the directory **toy_example** and run protTrace by issuing the following command
+  1. check in your protTrace config file that the parameter **species**  is set to **HUMAN**. For the next step, we assume that a config file **prot2.config**  is located in the directory **toy_example**.
+  1. change into the directory **toy_example** and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -f test.fasta -c prot2.config
