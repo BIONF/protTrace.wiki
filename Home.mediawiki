@@ -1,20 +1,20 @@
 == ProtTrace - Manual ==
 === Synopsis ===
 ProtTrace is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. By doing so, it helps to differentiate between the true absence of an ortholog in a given species, and its non-detection due to a limited search sensitivity. Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
-1. Compilation of an orthologous group for the seed protein
-either by querying existing ortholog collections (we use [[https://omabrowser.org/oma/home/|OMA groups]] as a default)
-      - or by compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [[https://github.com/BIONF/HaMStR|HaMStR OneSeq]]
-  - Search for [[http://pfam.xfam.org/|Pfam domains]] in the seed protein's sequence. This analysis requires a local installation of the [[ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/|Pfam database]], and of the [[http://hmmer.org/download.html|HMMER package]]. //Note, his information is later used for inferring [[https://www.ncbi.nlm.nih.gov/pubmed/22383532|position-specific constraints on the evolutionary process]].//
-  - Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [[http://www.iqtree.org/|IQ-TREE]] to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
-      - Rate of insertions and deletions
-      - length distribution of insertions and deletions
-      - Substitution rate scaling factor <m>kappa</m>
-  - Simulation of the seed protein with [[https://www.ncbi.nlm.nih.gov/pubmed/?term=REvovler++koestler|REvolver]] and determining the traceability curve
-      - Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
-      - Subsequent to each simulation step, the simulated sequence is used as a query in a [[ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/|BlastP search]] against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
-      - Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
-      - Compute the traceability curve
-  - In an optional step, the traceability results can be depicted on a phylogenetic tree. This requires, in addition, [[http://tree.bio.ed.ac.uk/software/figtree/|FigTree]].
+# Compilation of an orthologous group for the seed protein
+## Standard: Querying existing ortholog collections (we use [https://omabrowser.org/oma/home/ OMA groups] as a default)
+## Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [https://github.com/BIONF/HaMStR HaMStR OneSeq]
+# Search for [http://pfam.xfam.org/ Pfam domains] in the seed protein's sequence. This analysis requires a local installation of the [ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/ Pfam database], and of the [http://hmmer.org/download.html HMMER package]. //Note, his information is later used for inferring [https://www.ncbi.nlm.nih.gov/pubmed/22383532 position-specific constraints on the evolutionary process].//
+# Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [[http://www.iqtree.org/|IQ-TREE]] to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
+## Rate of insertions and deletions
+## length distribution of insertions and deletions
+## Substitution rate scaling factor <m>kappa</m>
+# Simulation of the seed protein with [https://www.ncbi.nlm.nih.gov/pubmed/?term=REvovler++koestler REvolver] and determining the traceability curve
+## Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
+## Subsequent to each simulation step, the simulated sequence is used as a query in a [ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ BlastP search] against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
+## Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
+## Compute the traceability curve
+# In an optional step, the traceability results can be depicted on a phylogenetic tree.
 
 The information flow through the program is shown in Figure {{ref>ProtTraceWorkflow}}. A high resolution PDF of the image is available {{:projects:prottrace:workflow-prottrace.v1.cap.pdf|here}}.
 
