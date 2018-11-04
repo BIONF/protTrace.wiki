@@ -35,7 +35,7 @@ ProtTrace is a simulation based approach to assess for a protein, the seed, over
 
 The information flow through the program is shown in Figure 1. A high resolution PDF of the image is available [HERE](images/workflow-prottrace.v1.cap.pdf).
 
-[[images/Workflow-ProtTrace.v1.png|My caption]] 
+![Alt Text](images/Workflow-ProtTrace.v1.png "Workflow of the protTrace") 
 
 **Figure 1 - Workflow of the protTrace analysis** The workflow is distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color.
 
@@ -71,8 +71,7 @@ The ProtTrace package contains scripts written in different languages. In order 
 
 ## Installation
 ### Setting up the Environment
-
-Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [:projects:prottrace:environment LINK] for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system.
+Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [LINK](https://github.com/BIONF/protTrace/wiki/EnvironmentSetUp) for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system.
 
 ### Installing protTrace
 
