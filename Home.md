@@ -5,11 +5,11 @@ ProtTrace is a simulation based approach to assess for a protein, the seed, over
 ## Standard: Querying existing ortholog collections (we use [https://omabrowser.org/oma/home/ OMA groups] as a default)
 ## Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [https://github.com/BIONF/HaMStR HaMStR OneSeq]
 # Search for [http://pfam.xfam.org/ Pfam domains] in the seed protein's sequence. This analysis requires a local installation of the [ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/ Pfam database], and of the [http://hmmer.org/download.html HMMER package]. //Note, his information is later used for inferring [https://www.ncbi.nlm.nih.gov/pubmed/22383532 position-specific constraints on the evolutionary process].//
-# Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [[http://www.iqtree.org/|IQ-TREE]] to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
+# Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [http://www.iqtree.org/ IQ-TREE] to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
 ## Rate of insertions and deletions
 ## length distribution of insertions and deletions
-## Substitution rate scaling factor <m>kappa</m>
-# Simulation of the seed protein with [https://www.ncbi.nlm.nih.gov/pubmed/?term=REvovler++koestler REvolver] and determining the traceability curve
+## Substitution rate scaling factor &kappa;
+# Simulation of the seed protein with [https://www.ncbi.nlm.nih.gov/pubmed/22383532 REvolver] and determining the traceability curve
 ## Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
 ## Subsequent to each simulation step, the simulated sequence is used as a query in a [ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ BlastP search] against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
 ## Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
@@ -18,47 +18,57 @@ ProtTrace is a simulation based approach to assess for a protein, the seed, over
 
 The information flow through the program is shown in Figure {{ref>ProtTraceWorkflow}}. A high resolution PDF of the image is available {{:projects:prottrace:workflow-prottrace.v1.cap.pdf|here}}.
 
-<figure ProtTraceWorkflow>
-
-{{:projects:prottrace:workflow-prottrace.v1.png?direct&720x405}}
-
-<caption><fs 0.8em>
-
-Workflow of the protTrace analysis distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color. Click [[:projects:prottrace#overview_of_the_prottrace_output|HERE]] to obtain further information about the various output files.
-
-</fs></caption></figure>
-
-===== System Requirements =====
-
-ProtTrace comes along with the requirements for some accessory software that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [[https://bioconda.github.io/|BIOCONDA]] channel of the [[https://anaconda.org/anaconda/conda|Conda]] package manager, so installation on Linux and on MacOS is straightforward.
+[[File:images/workflow-prottrace.v1.png||
+Workflow of the protTrace analysis distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color. Click [[:projects:prottrace#overview_of_the_prottrace_output|HERE]] to obtain further information about the various output files.]]
+==== System Requirements ====
+ProtTrace comes along with the requirements for some [#accessory software] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [https://bioconda.github.io/ BIOCONDA] channel of the [https://anaconda.org/anaconda/conda Conda] package manager, so installation on Linux and on MacOS is straightforward.
 
 ==== Operating system ====
-
 ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS.
 
 ==== Programming languages ====
-
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
-
-  - Python v2.7.13 or higher. //Note, ProtTrace will not run under Python 3//
-      - Install also the [[https://www.dendropy.org/|DendroPy]] module (can be done via conda).
-  - Perl v5 or higher including the following modules
-      - Getopt::Long
-      - List::Util 'first'
-      - LWP::Simple
-  - Java v1.7 or higher
-  - R v3 or higher
+* Python v2.7.13 or higher. //Note, ProtTrace will not run under Python 3//
+** Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
+* Perl v5 or higher including the following modules
+** Getopt::Long
+** List::Util
+** LWP::Simple
+* Java v1.7 or higher
+* R v3 or higher
 
 ==== Accessory software ====
-
-^Program name^Version^Description^Mandatory^BioConda|
-|[[https://mafft.cbrc.jp/alignment/software/|MAFFT]]|v6 or higher|Multiple Sequence alignment|yes|[[https://bioconda.github.io/recipes/mafft/README.html|yes]]|
-|[[https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download|Blast]]|v2.7 or higher|Sequence similarity based search|yes|[[https://bioconda.github.io/recipes/blast/README.html|yes]]|
-|[[http://hmmer.org/|HMMER]]|3.2 or higher|Sequence similarity based search using Hidden Markov Mode|yes|[[https://bioconda.github.io/recipes/hmmer/README.html|yes]]|
-|[[http://www.iqtree.org/|IQTREE]]|1.6.7.1 or higher|Phylogenetic tree reconstruction|yes|[[https://anaconda.org/bioconda/iqtree|yes]]|
-|[[https://github.com/BIONF/hamstr|HaMStR-OneSeq]]|v1 or higher|targeted ortholog search|no|no|
-|[[http://tree.bio.ed.ac.uk/software/figtree/|FigTree]]|v1.4 or higher|Display of phylogenetic trees|no|no|
-
+{| class=wikitable
+!Program name !Version !Description !Mandatory !BioConda
+|-
+|[https://mafft.cbrc.jp/alignment/software/ MAFFT]]|v6 or higher|Multiple Sequence alignment|yes
+|[https://bioconda.github.io/recipes/mafft/README.html yes]]|
+|-
+|[https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download Blast]
+|v2.7 or higher
+|Sequence similarity based search
+|yes
+|[https://bioconda.github.io/recipes/blast/README.html yes]
+|-
+|[http://hmmer.org/ HMMER]
+|3.2 or higher
+|Sequence similarity based search using Hidden Markov Mode
+|yes
+|[https://bioconda.github.io/recipes/hmmer/README.html yes]
+|-
+|[http://www.iqtree.org/ IQTREE]]
+|1.6.7.1 or higher
+|Phylogenetic tree reconstruction
+|yes
+|[https://anaconda.org/bioconda/iqtree yes]
+|-
+|[https://github.com/BIONF/hamstr HaMStR-OneSeq]
+|v1 or higher
+|targeted ortholog search
+|no
+|no
+|-
+|}
 ===== Installation =====
 
 ==== Setting up the environment ====
