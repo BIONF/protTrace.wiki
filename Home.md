@@ -18,7 +18,7 @@ ProtTrace is a simulation based approach to assess for a protein, the seed, over
 
 The information flow through the program is shown in Figure 1. A high resolution PDF of the image is available [HERE](images/workflow-prottrace.v1.cap.pdf).
 
-[[/images/Workflow-ProtTrace.v1.png|My caption]] 
+[[images/Workflow-ProtTrace.v1.png|My caption]] 
 
 **Figure 1 - Workflow of the protTrace analysis** The workflow is distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color.
 
@@ -154,7 +154,7 @@ The most convenient way of starting a protTrace analysis is to provide the progr
 ../bin/protTrace.py -i test.id -c prot.config
 </code>
 
-Click [HERE](/images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
+Click [HERE](images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
 
 ### Protein_Sequence
 
@@ -176,16 +176,16 @@ The followign table provides information about the main output files of the prot
 | ---- | -------- | ----------- |
 |Pfam domain annotation |[YEAST05874.hmm](images/YEAST05874.hmm.pdf) |File containing the hmmscan output for the seed sequence|
 |Ortholog identification|[ogIds_YEAST05874.txt](images/ogids_YEAST05874.pdf)|Members of the OMA ortholog group the seed protein belongs to|
-| |[ogSeqs_YEAST05874.fa](/images/ogseqs_YEAST05874.fa.pdf)|Amino acid sequences for the OMA ortholog group|
-| MSA of orthologous sequences|[ogSeqs_YEAST05874.phy](/images/ogSeqs_YEAST05874.phy)|MAFFT-linsi alignment of the orthologous sequences|
-| Phylogeny reconstruction|[ogSeqs_YEAST05874.phy.iqtree](/images/ogSeqs_YEAST05874.phy.iqtree)|ML tree reconstruction of the orthologous sequence|
-| Pairwise distance computation|[ogSeqs_YEAST05874.phy.mldist](/images/ogSeqs_YEAST05874.phy.mldist)|Computation of the pairwise ML distances between the orthologs|
-| Scaling factor|[scale_YEAST05874](/images/scale_YEAST05874.pdf)|Compare pairwise distances between sequences to pairwise distances of species|
-| Indel rate|[indel_YEAST05874](/images/indel_YEAST05874.pdf)|Rate and shape parameter of the geometric indel distribution|
-| Decay analysis|[full_decay_results_YEAST05874.txt](/images/full_decay_results_YEAST05874.pdf)|Results of the simulation procedure|
-| |[decay_summary_YEAST05874.txt](/images/decay_summary_YEAST05874.pdf)|Summary of decay analysis over 100 repetitions|
-| |[decay_summary_YEAST05874.txt.pdf](/images/decay_summary_YEAST05874.txt.pdf)|Graphical display of the traceability curve|
-| |[trace_results_YEAST05874.txt](/images/trace_results_YEAST05874.pdf)|This file contains traceabilities for every reference taxon listed in your Xref_mapping_file (species_tree_maping.txt). The third column in the file gives the traceabilities values|
-| Visualization|[nexus_YEAST05874_edit.nexus.pdf](/images/nexus_YEAST05874_edit.nexus.pdf)|Display of the traceability results on the taxonomy tree. The traceability index (TI) of the seed protein in the respective species is color coded from green, representing high a high TI, to yellow, representing intermediate TI, and finally to red, representing a low TI|
-| |[YEAST05874_phyloMatrix.txt](/images/YEAST05874_phyloMatrix.pdf)|Tabular output of the traceability analysis for upload and visualization in PhyloProfile|
+| |[ogSeqs_YEAST05874.fa](images/ogseqs_YEAST05874.fa.pdf)|Amino acid sequences for the OMA ortholog group|
+| MSA of orthologous sequences|[ogSeqs_YEAST05874.phy](images/ogSeqs_YEAST05874.phy)|MAFFT-linsi alignment of the orthologous sequences|
+| Phylogeny reconstruction|[ogSeqs_YEAST05874.phy.iqtree](images/ogSeqs_YEAST05874.phy.iqtree)|ML tree reconstruction of the orthologous sequence|
+| Pairwise distance computation|[ogSeqs_YEAST05874.phy.mldist](images/ogSeqs_YEAST05874.phy.mldist)|Computation of the pairwise ML distances between the orthologs|
+| Scaling factor|[scale_YEAST05874](images/scale_YEAST05874.pdf)|Compare pairwise distances between sequences to pairwise distances of species|
+| Indel rate|[indel_YEAST05874](images/indel_YEAST05874.pdf)|Rate and shape parameter of the geometric indel distribution|
+| Decay analysis|[full_decay_results_YEAST05874.txt](images/full_decay_results_YEAST05874.pdf)|Results of the simulation procedure|
+| |[decay_summary_YEAST05874.txt](images/decay_summary_YEAST05874.pdf)|Summary of decay analysis over 100 repetitions|
+| |[decay_summary_YEAST05874.txt.pdf](images/decay_summary_YEAST05874.txt.pdf)|Graphical display of the traceability curve|
+| |[trace_results_YEAST05874.txt](images/trace_results_YEAST05874.pdf)|This file contains traceabilities for every reference taxon listed in your Xref_mapping_file (species_tree_maping.txt). The third column in the file gives the traceabilities values|
+| Visualization|[nexus_YEAST05874_edit.nexus.pdf](images/nexus_YEAST05874_edit.nexus.pdf)|Display of the traceability results on the taxonomy tree. The traceability index (TI) of the seed protein in the respective species is color coded from green, representing high a high TI, to yellow, representing intermediate TI, and finally to red, representing a low TI|
+| |[YEAST05874_phyloMatrix.txt](images/YEAST05874_phyloMatrix.pdf)|Tabular output of the traceability analysis for upload and visualization in PhyloProfile|
 
