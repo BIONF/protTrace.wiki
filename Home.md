@@ -27,7 +27,7 @@ Click :projects:prottrace#overview_of_the_prottrace_output HERE to obtain furthe
 
 ## System_Requirements
 
-ProtTrace comes along with the requirements for some [[#Accessory_Software]] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [BIOCONDA](https://bioconda.github.io/|) channel of the [Conda]https://anaconda.org/anaconda/conda) package manager, so installation on Linux and on MacOS is straightforward.
+ProtTrace comes along with the requirements for some [[#Accessory_Software]] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [BIOCONDA](https://bioconda.github.io/|) channel of the [Conda](https://anaconda.org/anaconda/conda) package manager, so installation on Linux and on MacOS is straightforward.
 
 ## Operating_System
 ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS.
@@ -51,12 +51,13 @@ The ProtTrace package contains scripts written in different languages. In order 
 |[http://hmmer.org/ HMMER]|3.2 or higher|Sequence similarity based search using Hidden Markov Mode|yes|[https://bioconda.github.io/recipes/hmmer/README.html yes]|
 |[http://www.iqtree.org/ IQTREE]|1.6.7.1 or higher|Phylogenetic tree reconstruction|yes|[https://anaconda.org/bioconda/iqtree yes]|
 |[https://github.com/BIONF/hamstr HaMStR-OneSeq]|v1 or higher|targeted ortholog search|no|no|
-=== Installation ===
-==== Environment ====
+
+## Installation
+### Environment
 
 Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [:projects:prottrace:environment LINK] for a detailed instruction of how to set up the environment using the  [https://conda.io/docs/ Conda]  package management system.
 
-==== protTrace ====
+### protTrace
 
 Use the following steps to create a standard instance of ''protTrace''  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
 # Change to a directory where you want the ProtTrace package to be installed
@@ -68,7 +69,7 @@ Use the following steps to create a standard instance of ''protTrace''  on your 
 
 This installs all the programs in the directory from which you issued the command.
 
-==== Testing ====
+### Testing
 
 Change to the ''protTrace''  directory and run the script ''create_conf.pl''. This will test for the existence of all software dependencies, and optionally can download the necessary data from the [https://omabrowser.org OMA web pages] and from  [https://pfam.xfam.org Pfam].
 
@@ -94,7 +95,7 @@ The script will perform the following steps:
 
 If all tests succeeded, protTrace will be ready to run. In case, a problem occurs, it will be printed to the screen. On top of this, a log file will be generated.
 
-==== Accessory_Data ====
+### Accessory_Data
 
 protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [https://en.wikipedia.org/wiki/FASTA fasta]  format, and the [https://pfam.xfam.org Pfam database].
 * If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script ''create_conf.pl''. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [[:projects:prottrace:oma|HERE]] for details about downloading and preparing the OMA ortholog assignments.
@@ -106,7 +107,7 @@ protTrace requires, by default, orthologous groups assigned by  [https://omabrow
 
 for this purpose. '''Note:''' The script will attempt to download about 6Gb of data, so this may take a while. The files will be placed in the ''used_files''  directory.
 
-=== Configuration ===
+## Configuration
 
 For running protTrace, you will have to configure the individual run parameters that are then passed on to the program via the config file. For creating an initial config file, run the script
 
@@ -138,11 +139,11 @@ The script will then guide you through the update procedure.
 
 **[[:projects:prottrace:options:configure|See the following code as an example]]**
 
-=== Testing ===
+## Testing 
 
 Once you have completed all installation steps and did run the configuration script ''create_conf.pl''  you should be ready to go. We have provided two example files in the directory toy_example with which you can test your protTrace installation.
 
-==== OMA_Ids ====
+### OMA_Ids
 
 The most convenient way of starting a protTrace analysis is to provide the program an OMA sequence id. The file test.id contains the OMA id [[https://omabrowser.org/oma/info/YEAST05874/|YEAST05874]]. To start a traceability analysis with this sequence, run protTrace as following:
 
@@ -155,9 +156,9 @@ The most convenient way of starting a protTrace analysis is to provide the progr
 
 Click {{:projects:prottrace:test.id.output.pdf|HERE}}  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
 
-==== Protein_Sequence ====
+### Protein_Sequence
 
-Optionall, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
+Optionally, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
 
 # check in your protTrace config file that the parameter '''''species'''''  is set to '''''HUMAN'''''. For the next step, we assume that a config file '''''prot2.config'''''  is located in the directory '''''toy_example'''''.
 # change into the directory '''''toy_example''''' and run protTrace by issuing the following command
@@ -168,69 +169,25 @@ Optionall, you can start protTrace using a protein sequence in FASTA format as t
 
 Click {{:projects:prottrace:test.fa.output.pdf|HERE}}  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
 
-=== protTrace_Output ===
-{| class=wikitable
-! style="text-align:left;"|Task
-!Filename
-!Description
-|-
-!Pfam domain annotation
-|{{:projects:prottrace:yeast05874.hmm.pdf|YEAST05874.hmm}} 
-|File containing the hmmscan output for the seed sequence
-|-
-!Ortholog identification
-|{{:projects:ogids_yeast05874.pdf|ogIds_YEAST05874.txt}}
-|Members of the OMA ortholog group the seed protein is part of
-|-
-|
-|{{:projects:ogseqs_yeast05874.fa.pdf|ogSeqs_YEAST05874.fa}}
-|Amino acid sequences for the OMA ortholog group
-|-
-! MSA of orthologous sequences
-|{{:projects:prottrace:ogseqs_yeast05874.phy.pdf|ogSeqs_YEAST05874.phy}}
-|MAFFT-linsi alignment of the orthologous sequences
-|-
-! Phylogeny reconstruction
-|{{:projects:ogseqs_yeast05874.phy.iqtree.pdf|ogSeqs_YEAST05874.phy.iqtree}}
-|ML tree reconstruction of the orthologous sequence
-|-
-! Pairwise distance computation
-|{{:projects:ogseqs_yeast05874.phy.mldist.pdf|ogSeqs_YEAST05874.phy.mldist}}
-|Computation of the pairwise ML distances between the orthologs
-|-
-! Scaling factor
-|{{:projects:prottrace:scale_yeast05874.pdf|scale_YEAST05874}}
-|Compare pairwise distances between sequences to pairwise distances of species
-|-
-! Indel rate
-|{{:projects:indel_yeast05874.pdf|indel_YEAST05874}}
-|Rate and shape parameter of the geometric indel distribution
-|-
-! Decay analysis
-|{{:projects:prottrace:full_decay_results_yeast05874.pdf|full_decay_results_YEAST05874.txt}}
-|Results of the simulation procedure
-|-
-| 
-|{{:projects:prottrace:decay_summary_yeast05874.pdf|decay_summary_YEAST05874.txt}}
-|Summary of decay analysis over 100 repetitions
-|-
-| 
-|{{:projects:prottrace:decay_summary_yeast05874.txt.pdf|decay_summary_YEAST05874.txt.pdf}}
-|Graphical display of the traceability curve
-|-
-| 
-|{{:projects:prottrace:trace_results_yeast05874.pdf|trace_results_YEAST05874.txt}} 
-|This file contains traceabilities for every reference taxon listed in your Xref_mapping_file (species_tree_maping.txt). The third column in the file gives the traceabilities values
-|-
-! Visualization
-|{{:projects:prottrace:nexus_yeast05874_edit.nexus.pdf|nexus_YEAST05874_edit.nexus.pdf}}
-|Display of the traceability results on the taxonomy tree. The traceability index (TI) of the seed protein in the respective species is color coded from green, representing high a high TI, to yellow, representing intermediate TI, and finally to red, representing a low TI
-|-
-| 
-|{{:projects:prottrace:yeast05874_phylomatrix.pdf|YEAST05874_phyloMatrix.txt}} 
-|Tabular output of the traceability analysis for upload and visualization in PhyloProfile
-|-
-|}
+## protTrace_Output
+
+| Task | Filename | Description |
+| ---- | -------- | ----------- |
+|Pfam domain annotation |{{:projects:prottrace:yeast05874.hmm.pdf|YEAST05874.hmm}} |File containing the hmmscan output for the seed sequence|
+|Ortholog identification|{{:projects:ogids_yeast05874.pdf|ogIds_YEAST05874.txt}}|Members of the OMA ortholog group the seed protein is part of|
+| |{{:projects:ogseqs_yeast05874.fa.pdf|ogSeqs_YEAST05874.fa}}|Amino acid sequences for the OMA ortholog group|
+| MSA of orthologous sequences|{{:projects:prottrace:ogseqs_yeast05874.phy.pdf|ogSeqs_YEAST05874.phy}}|MAFFT-linsi alignment of the orthologous sequences|
+| Phylogeny reconstruction|{{:projects:ogseqs_yeast05874.phy.iqtree.pdf|ogSeqs_YEAST05874.phy.iqtree}}|ML tree reconstruction of the orthologous sequence|
+| Pairwise distance computation|{{:projects:ogseqs_yeast05874.phy.mldist.pdf|ogSeqs_YEAST05874.phy.mldist}}|Computation of the pairwise ML distances between the orthologs|
+| Scaling factor|{{:projects:prottrace:scale_yeast05874.pdf|scale_YEAST05874}}|Compare pairwise distances between sequences to pairwise distances of species|
+| Indel rate|{{:projects:indel_yeast05874.pdf|indel_YEAST05874}}|Rate and shape parameter of the geometric indel distribution|
+| Decay analysis|{{:projects:prottrace:full_decay_results_yeast05874.pdf|full_decay_results_YEAST05874.txt}}|Results of the simulation procedure|
+| |{{:projects:prottrace:decay_summary_yeast05874.pdf|decay_summary_YEAST05874.txt}}|Summary of decay analysis over 100 repetitions|
+| |{{:projects:prottrace:decay_summary_yeast05874.txt.pdf|decay_summary_YEAST05874.txt.pdf}}|Graphical display of the traceability curve|
+| |{{:projects:prottrace:trace_results_yeast05874.pdf|trace_results_YEAST05874.txt}} |This file contains traceabilities for every reference taxon listed in your Xref_mapping_file (species_tree_maping.txt). The third column in the file gives the traceabilities values|
+| Visualization|{{:projects:prottrace:nexus_yeast05874_edit.nexus.pdf|nexus_YEAST05874_edit.nexus.pdf}}|Display of the traceability results on the taxonomy tree. The traceability index (TI) of the seed protein in the respective species is color coded from green, representing high a high TI, to yellow, representing intermediate TI, and finally to red, representing a low TI|
+| |{{:projects:prottrace:yeast05874_phylomatrix.pdf|YEAST05874_phyloMatrix.txt}} |Tabular output of the traceability analysis for upload and visualization in PhyloProfile|
+
 Main output files of the protTrace run using YEAST05874 as the seed protein. Meta-results, such as Blast libraries, and protein set collections for the YEAST, which are generated in the course of the analysis are not listed.
 
 
