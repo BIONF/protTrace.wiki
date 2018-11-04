@@ -44,44 +44,13 @@ The ProtTrace package contains scripts written in different languages. In order 
 4. R v3 or higher
 ### Accessory_Software
 
-{| class=wikitable
-! Program name 
-! Version 
-! Description 
-! Mandatory 
-! BioConda
-|-
-|[https://mafft.cbrc.jp/alignment/software/ MAFFT]
-|v6 or higher
-|Multiple Sequence alignment
-|yes
-|[https://bioconda.github.io/recipes/mafft/README.html yes]
-|-
-|[https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download Blast]
-|v2.7 or higher
-|Sequence similarity based search
-|yes
-|[https://bioconda.github.io/recipes/blast/README.html yes]
-|-
-|[http://hmmer.org/ HMMER]
-|3.2 or higher
-|Sequence similarity based search using Hidden Markov Mode
-|yes
-|[https://bioconda.github.io/recipes/hmmer/README.html yes]
-|-
-|[http://www.iqtree.org/ IQTREE]
-|1.6.7.1 or higher
-|Phylogenetic tree reconstruction
-|yes
-|[https://anaconda.org/bioconda/iqtree yes]
-|-
-|[https://github.com/BIONF/hamstr HaMStR-OneSeq]
-|v1 or higher
-|targeted ortholog search
-|no
-|no
-|-
-|}
+| Program name | Version | Description | Mandatory | BioConda |
+|------------- | ------- | ----------- | --------- | -------- |
+|[https://mafft.cbrc.jp/alignment/software/ MAFFT] |v6 or higher|Multiple Sequence alignment|yes|[https://bioconda.github.io/recipes/mafft/README.html yes]|
+|[https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download Blast]|v2.7 or higher|Sequence similarity based search|yes|[https://bioconda.github.io/recipes/blast/README.html yes]|
+|[http://hmmer.org/ HMMER]|3.2 or higher|Sequence similarity based search using Hidden Markov Mode|yes|[https://bioconda.github.io/recipes/hmmer/README.html yes]|
+|[http://www.iqtree.org/ IQTREE]|1.6.7.1 or higher|Phylogenetic tree reconstruction|yes|[https://anaconda.org/bioconda/iqtree yes]|
+|[https://github.com/BIONF/hamstr HaMStR-OneSeq]|v1 or higher|targeted ortholog search|no|no|
 === Installation ===
 ==== Environment ====
 
