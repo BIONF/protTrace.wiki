@@ -177,9 +177,9 @@ The followign table provides information about the main output files of the prot
 |Pfam domain annotation |[YEAST05874.hmm](images/YEAST05874.hmm.pdf) |File containing the hmmscan output for the seed sequence|
 |Ortholog identification|[ogIds_YEAST05874.txt](images/ogids_YEAST05874.pdf)|Members of the OMA ortholog group the seed protein belongs to|
 | |[ogSeqs_YEAST05874.fa](images/ogseqs_YEAST05874.fa.pdf)|Amino acid sequences for the OMA ortholog group|
-| MSA of orthologous sequences|[ogSeqs_YEAST05874.phy](images/ogSeqs_YEAST05874.phy)|MAFFT-linsi alignment of the orthologous sequences|
-| Phylogeny reconstruction|[ogSeqs_YEAST05874.phy.iqtree](images/ogSeqs_YEAST05874.phy.iqtree)|ML tree reconstruction of the orthologous sequence|
-| Pairwise distance computation|[ogSeqs_YEAST05874.phy.mldist](images/ogSeqs_YEAST05874.phy.mldist)|Computation of the pairwise ML distances between the orthologs|
+| MSA of orthologous sequences|[ogSeqs_YEAST05874.phy](images/ogSeqs_YEAST05874.phy.pdf)|MAFFT-linsi alignment of the orthologous sequences|
+| Phylogeny reconstruction|[ogSeqs_YEAST05874.phy.iqtree](images/ogSeqs_YEAST05874.phy.iqtree.pdf)|ML tree reconstruction of the orthologous sequence|
+| Pairwise distance computation|[ogSeqs_YEAST05874.phy.mldist](images/ogSeqs_YEAST05874.phy.mldist.pdf)|Computation of the pairwise ML distances between the orthologs|
 | Scaling factor|[scale_YEAST05874](images/scale_YEAST05874.pdf)|Compare pairwise distances between sequences to pairwise distances of species|
 | Indel rate|[indel_YEAST05874](images/indel_YEAST05874.pdf)|Rate and shape parameter of the geometric indel distribution|
 | Decay analysis|[full_decay_results_YEAST05874.txt](images/full_decay_results_YEAST05874.pdf)|Results of the simulation procedure|
