@@ -21,9 +21,11 @@ The information flow through the program is shown in Figure 1. A high resolution
 File:images/workflow-prottrace.v1.png||Workflow of the protTrace analysis distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color. Click :projects:prottrace#overview_of_the_prottrace_output HERE to obtain further information about the various output files.
 
 === System Requirements ===
+
 ProtTrace comes along with the requirements for some [[#Accessory software]] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [https://bioconda.github.io/ BIOCONDA] channel of the [https://anaconda.org/anaconda/conda Conda] package manager, so installation on Linux and on MacOS is straightforward.
 
 ==== Operating system ====
+
 ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS.
 
 ==== Programming languages ====
@@ -193,13 +195,14 @@ Click {{:projects:prottrace:test.fa.output.pdf|HERE}}  to access a summary of th
 
 ===== Overview of the protTrace output =====
 {| class=wikitable
-!Task
+! style="text-align:left;"|Task
 !Filename
 !Description
 |-
 !Pfam domain annotation
 |{{:projects:prottrace:yeast05874.hmm.pdf|YEAST05874.hmm}} 
-|File containing the hmmscan output for the seed sequence|
+|File containing the hmmscan output for the seed sequence
+|-
 !Ortholog identification
 |{{:projects:ogids_yeast05874.pdf|ogIds_YEAST05874.txt}}
 |Members of the OMA ortholog group the seed protein is part of
