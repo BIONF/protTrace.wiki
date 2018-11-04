@@ -15,8 +15,8 @@ For each protTrace run you need to specify a config file that controls the the p
   * **map_traceability_tree** [YES|NO] - Default NO
     * Selecting this option will colorize a taxonomy tree according to the traceability values of the seed protein in the corresponding species. In additon, a mapping file be generated that specifies the traceability index for the seed protein in each species.
 
-===== Preprocessing ======
-A series of events occur in preprocessing step
+## Preprocessing
+The following tasks are accomplished in preprocessing step
   * Preparation of BLAST directory for subsequent traceability calculations
   * Compilation of orthologs (Default: OMA)
   * Multiple sequence alignment of orthologoys sequences (MAFFT_LINSI)
@@ -25,7 +25,7 @@ A series of events occur in preprocessing step
   * Insertion / deletion (indel) rates calculation (IQ-TREE)
   * Preparation of the input parameter XML file for REvolver simulations
   * OPTIONALLY: Feature architecture similarity (FAS) score computation between seed protein and ortholog. This requires the installation of the HaMStR package
-==== Basic preprocessing ====
+### Basic preprocessing
 The following parameters are the main switches controlling the first step in the protTrace workflow.
   * **preprocessing** [YES|NO] - Default YES
     * specifies whether the preprocessing procedure is performed
@@ -34,7 +34,7 @@ The following parameters are the main switches controlling the first step in the
   * **search_oma_database** [YES|NO] - Default YES
     * specifies whether you want protTrace to use pre-computed orthologous groups from OMA. If set to 'NO', you will have to set the option run_hamstrOneSeq to 'YES'
 
-==== Advanced Preprocessing ====
+### Advanced Preprocessing
 With the help of the following options you can fine-tune the behaviour of protTrace during the preprocessing step.
   * **run_hamstr** [YES|NO] - Default NO
     * set to 'YES' when you want to extend the pre-computed orthologous groups with HaMStR. Requires a fully functional installation of the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
@@ -44,13 +44,13 @@ With the help of the following options you can fine-tune the behaviour of protTr
     * Set to 'YES' to include inparalogs in the analysis
   * **fas_score** [YES|NO] - Default NO (STILL EXPERIMENTAL)
     * Set to 'YES' to activate the computation of the feature architecture similarity between the seed protein and of its ortholog. Requires a fully functional installation of the the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
-===== Scaling Factor =====
+## Scaling Factor
   * **calculate_scaling_factor** [YES|NO] - Default YES
     * Set to 'YES' to compute the relative substition rate of the seed protein by comparing the pairwise distances of the orthologs to the pairwise distances of the corresponding species. 
   * **default_scaling_factor** [FLOAT] - Default 1.57
     * Allows you to adjust the relative substitution rate for cases where the number of orthologs does not allow the empirical inference. 
 
-===== Indel parameter =====
+## Indel parameter
   * **perform_msa** [YES|NO] - Default YES
     * Set to 'NO' if you plan to provide protTrace with an already existing MSA for the ortholog group. Make sure to follow the naming convention.
   * **calculate_indel** [YES|NO] - Default YES
@@ -59,7 +59,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
     * Specifies the default indel rate in case that the number of orthologs for a seed protein does not suffice to compute an empirical indel rate (<4). Default value is derived from the analysis of the Yeast gene set.
   * **default_indel_distribution** [FLOAT] - Default 0.25
     * Specifies the default shape parameter of the geometric distribution used to model the indel length distribution.
-===== Traceability calculation =====
+## Traceability calculation
   * **traceability_calculation** [YES|NO] - Default YES
     * set to 'NO' to omitt the traceability computation
   * **aa_substitution_matrix**  [JTT|WAG|LG|Blosum62|mtMAM|mtREV|mtART] - Default WAG
@@ -67,7 +67,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
   * **simulation_runs** [INTEGER] - Default 100
     * specifies the number of REvolver simulations 
 
-===== Program paths =====
+## Program paths
   * **iqtree** [PATH TO EXECUTABLE] - NONE (essential)
     * determined by create_conf.pl((works only if the program is in the default PATH)), alternatively provide the absolute path to the executable including the program name.
   * **linsi** [PATH TO EXECUTABLE] - NONE (essential)
@@ -87,7 +87,7 @@ With the help of the following options you can fine-tune the behaviour of protTr
   * **oneseq** [PATH TO EXECUTABLE] - NONE (optional)
     * provide the absolute path to the executable including the program name.
 
-===== Paths to files =====
+## Paths to files 
   * **REvolver** [REvolver.jar] - Default Path2protTrace-dir/used_files/REvolver.jar
   * **simulation_tree** [stepWiseTree.nw] - Default Path2protTrace-dir/used_files/stepWiseTree.nw
   * **decay_script** [r_nonlinear_leastsquare.R] - Default  Path2protTrace-dir/used_files/r_nonlinear_leastsquare.R
