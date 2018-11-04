@@ -52,7 +52,7 @@ ProtTrace is written in Java and runs platform-independent. However, some access
 ### Programming Languages
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
   1. Python v2.7.13 or higher. **Note, ProtTrace will not run under Python 3**
-     1. Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via conda).
+     1. Install also the [[https://www.dendropy.org/ DendroPy]] module (can be done via [Conda](https://github.com/BIONF/protTrace/wiki/EnvironmentSetUp).
   1. Perl v5 or higher including the following modules
      1. Getopt::Long
      1. List::Util
