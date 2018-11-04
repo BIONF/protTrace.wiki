@@ -4,12 +4,14 @@ We assume that you are reasonably familiar with using command lines in a termina
 ## Installation of the Conda package management system
 
 When you visit the [Conda website](https://docs.anaconda.com/anaconda/install/) you will be presented with an easy-to-follow guideline of how to install the Conda package manager (Figure 1)
-[[images/anaconda.png|test]]
+
+[[images/Anaconda.png|test]]
+
 **Figure 1 - The Anaconda installation page**
 
 Click on the appropriate link that matches your operation system. This will bring you to a page from which you can select a graphical installer (Figure 2).
 
-![alt text](https://github.com/BIONF/protTrace/wiki/images/anaconda-nextstep.png "Logo Title Text 1")
+![alt text](https://github.com/BIONF/protTrace/wiki/images/Anaconda-nextstep.png "Logo Title Text 1")
 
 **Figure 2 - Screenshot of the graphical installer web page for Anaconda**. Make sure to select the installer for the Python 2.7 version.
 
