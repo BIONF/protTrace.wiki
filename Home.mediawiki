@@ -76,18 +76,14 @@ The ProtTrace package contains scripts written in different languages. In order 
 |no
 |-
 |}
-===== Installation =====
-
+=== Installation ===
 ==== Setting up the environment ====
-
-Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [[:projects:prottrace:environment|LINK]] for a detailed instruction of how to set up the environment using the [[https://conda.io/docs/|Conda]] package management system.
+Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [:projects:prottrace:environment LINK] for a detailed instruction of how to set up the environment using the  [https://conda.io/docs/ Conda]  package management system.
 
 ==== Installing protTrace ====
-
 Use the following steps to create a standard instance of //protTrace//  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
-
-  - Change to a directory where you want the ProtTrace package to be installed
-  - clone the git repository by typing
+# Change to a directory where you want the ProtTrace package to be installed
+# clone the git repository by typing
 
 <code>
  git clone https://github.com/BIONF/protTrace.git
