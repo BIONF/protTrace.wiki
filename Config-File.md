@@ -1,9 +1,8 @@
-[link text](images/Workflow-ProtTrace.v1.cap.pdf "ALT TEXT")
 # The protTrace configuration file
 For each protTrace run you need to specify a config file that controls the the protTrace workflow. The initial config file is generated when you run the generate_conf.pl script. For subsequent runs you can either edit the config file manually using any text editor, or you re-run the generat_conf.pl script using the option //-update//.
 ## General options
-  - **species** [Five Letter Abbreviation] - Default YEAST
-    * Use this option to specify the seed species, i.e. the species your protein of interest was derived from. Currently, we are only supporting species abbreviations as they are used by [[https://omabrowser.org|OMA]]. If you are unsure how to abbreviate your species, take a look at the [[https://omabrowser.org/All/oma-species.txt|species information provided online by OMA]].
+  * **species** [Five Letter Abbreviation] - Default YEAST
+     * Use this option to specify the seed species, i.e. the species your protein of interest was derived from. Currently, we are only supporting species abbreviations as they are used by [[https://omabrowser.org|OMA]]. If you are unsure how to abbreviate your species, take a look at the [[https://omabrowser.org/All/oma-species.txt|species information provided online by OMA]].
   - **nr_of_processors** [INT] - Default 1
     * The number of processors to be used by protTrace
   - **delete_temporary_files** [YES|NO] - Default YES
