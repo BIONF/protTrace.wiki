@@ -43,7 +43,7 @@ Once you have the Conda package manager installed, proceed with the following st
 to each of the commands below.
 
 ### Dendropy
-**The [[https://www.dendropy.org/|dendropy]] package**
+**The [dendropy](https://www.dendropy.org/) package**
 
 ```
 conda install dendropy
@@ -70,9 +70,9 @@ conda install iqtree
 ```
   * In case you get an error message about a missing *libomp*, just install the missing dependency
      * **MacOS**  
-        * using the MacOS package manager [[https://brew.sh/|homebrew]]. If you have homebrew installed on your system, just type<code>brew install libomp</code> Otherwise, follow the the installation guidelines for homebrew first
+        * using the MacOS package manager [homebrew](https://brew.sh/|homebrew). If you have homebrew installed on your system, just type ```brew install libomp``` Otherwise, follow the the installation guidelines for homebrew first.
   * **Ubuntu**
-     * <code>sudo apt install libomp-dev</code>
+     * ```sudo apt install libomp-dev```
   * Either of the two should fix your problem. Of course, you can use any other method to install libomp on your system
 
 ### HaMStR (optional)
