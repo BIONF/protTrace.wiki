@@ -11,7 +11,7 @@ ACVGIMAVTWGIGFLHSVSQLAFAVHLLFCGPNEVDSFYCDLPRVIKLACTDTYRLDIMVIANSGV
 LTVCSFVLLIISYTIILMTIQHRPLDKSSKALSTLTAHITVVLLFFGPCVFIYAWPFPIKSLDKFL
 AVFYSVITPLLNPIIYTLRNKDMKTAIRQLRKWDAHSSVKF
 ```
-   * Make sure the orthologs file is in a single-line fasta format. See [HERE](https://github.com/BIONF/protTrace/wiki/PreparingOMA) for an awk command that fulfills this task
+   * Make sure the sequences in the orthologs file are formatted such, that each sequence is represented in a single line, and is not interrupted by line breaks. See [HERE](https://github.com/BIONF/protTrace/wiki/PreparingOMA) for an awk command that fulfills this task
    * Change the fasta header inside the ortholog file have to contain only the species name according to the OMA format. A simple example file is shown below. The file should be placed under
  **/path/to/protTrace/cache/ogSeqs_Human_OR4F5.fa** 
 ```
