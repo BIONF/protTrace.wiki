@@ -155,7 +155,7 @@ The script will then guide you through the update procedure.
   1. As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
   1. Once all parameters have been set, the config file will be saved and is ready to use.
 
-**[[:projects:prottrace:options:configure|See the following code as an example]]**
+**[See the following code as an example](https://github.com/BIONF/protTrace/wiki/create_conf.pl)**
 
 ## Test Run 
 
