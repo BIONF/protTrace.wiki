@@ -1,9 +1,8 @@
 # Formatting of Custom Ortholog Groups
 If you wish to use  pre-computed orthologs for your seed protein, then set orthologs_prediction in the parameter group [Basic Preprocessing](https://github.com/BIONF/protTrace/wiki/Config-File#basic-preprocessing) to *NO*. You will then have to provide protTrace with your pre-computed orthologs. 
 
-   * Copy the orthologs file in the cache directory and rename the file to **ogSeqs_$seedProteinName.fa**. The $seedProteinName should be the same fasta identifier as provided in the input fasta file for protTrace run. For example, if your seed protein input file is as shown below, then the $seedProteinName should be ‘Human_OR4F5’.
-  
-(/path/to/protTrace/toy_example/seed_protein.fa)
+   * Copy the orthologs file in the cache directory and rename the file to **ogSeqs_$seedProteinName.fa**. Replace the $seedProteinName with the protein name as displayed in the header of the input fasta file for protTrace run. For example, if your seed protein input file is as shown below, then the $seedProteinName should be ‘Human_OR4F5’.
+
 ```
 >Human_OR4F5
 MVTEFIFLGLSDSQELQTFLFMLFFVFYGGIVFGNLLIVITVVSDSHLHSPMYFLLANLSLIDLSL SSVTAPKMITDFFSQRKVISFKGCLVQIFLLHFFGGSEMVILIAMGFDRYIAICKPLHYTTIMCGN ACVGIMAVTWGIGFLHSVSQLAFAVHLLFCGPNEVDSFYCDLPRVIKLACTDTYRLDIMVIANSGV LTVCSFVLLIISYTIILMTIQHRPLDKSSKALSTLTAHITVVLLFFGPCVFIYAWPFPIKSLDKFL 
