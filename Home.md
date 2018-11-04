@@ -26,7 +26,7 @@ ProtTrace is a simulation based approach to assess for a protein, the seed, over
      1. Rate of insertions and deletions
      1. length distribution of insertions and deletions
      1. Substitution rate scaling factor &kappa;
-  1. Simulation of the seed protein with [REvolver](https://www.ncbi.nlm.nih.gov/pubmed/22383532) and determining the traceability curve
+  1. Simulation of the seed protein evolution with [REvolver](https://www.ncbi.nlm.nih.gov/pubmed/22383532) and determining the traceability curve
      1. Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
      1. Subsequent to each simulation step, the simulated sequence is used as a query in a [BlastP search](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
      1. Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
