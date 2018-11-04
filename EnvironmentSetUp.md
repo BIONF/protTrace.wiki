@@ -8,11 +8,9 @@ When you visit the [Conda website](https://docs.anaconda.com/anaconda/install/) 
 ![alt text](images/Anaconda.png "The Anaconda installation page")
 
 
-Click on the appropriate link that matches your operation system. This will bring you to a page from which you can select a graphical installer (Figure 2).
+Click on the appropriate link that matches your operation system. This will bring you to a page from which you can select a graphical installer. Make sure to select the installer for the Python 2.7 version.
 
-![alt text](https://github.com/BIONF/protTrace/wiki/images/Anaconda-nextstep.png "Logo Title Text 1")
-
-**Figure 2 - Screenshot of the graphical installer web page for Anaconda**. Make sure to select the installer for the Python 2.7 version.
+![alt text](https://github.com/BIONF/protTrace/wiki/images/Anaconda-nextstep.png "Screenshot of the graphical installer web page for Anaconda**. ")
 
 Once you have downloaded the graphical installer, it will guide you through the installation. If the installation was successful, you should be able to access *conda*  from within a terminal. Check this out by opening a terminal and type
 
