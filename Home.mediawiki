@@ -22,9 +22,9 @@ File:images/workflow-prottrace.v1.png||Workflow of the protTrace analysis distin
 
 === System_Requirements ===
 
-ProtTrace comes along with the requirements for some [[#Accessory-software]] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [https://bioconda.github.io/ BIOCONDA] channel of the [https://anaconda.org/anaconda/conda Conda] package manager, so installation on Linux and on MacOS is straightforward.
+ProtTrace comes along with the requirements for some [[#Accessory_Software]] that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [https://bioconda.github.io/ BIOCONDA] channel of the [https://anaconda.org/anaconda/conda Conda] package manager, so installation on Linux and on MacOS is straightforward.
 
-==== <span id="Operating_System"></span>Operating System ====
+==== Operating_System ====
 ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS.
 
 ==== Programming_Languages ====
@@ -181,7 +181,7 @@ The most convenient way of starting a protTrace analysis is to provide the progr
 
 Click {{:projects:prottrace:test.id.output.pdf|HERE}}  to access a summary of the command line output during the protTrace run. Table 1 summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
 
-==== Protein-sequence ====
+==== Protein_Sequence ====
 
 Optionall, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
 
@@ -194,7 +194,7 @@ Optionall, you can start protTrace using a protein sequence in FASTA format as t
 
 Click {{:projects:prottrace:test.fa.output.pdf|HERE}}  to access a summary of the command line output during the protTrace run. The output produced is analogous to the one shown in table 1.
 
-=== Output ===
+=== protTrace_Output ===
 {| class=wikitable
 ! style="text-align:left;"|Task
 !Filename
