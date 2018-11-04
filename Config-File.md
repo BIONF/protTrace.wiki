@@ -1,7 +1,7 @@
 # Table of Contents
   * [The proteTrace Configuration File](#the-prottrace-configuration-file)
      * [Genral Options](#general-options)
-# The protTrace cCnfiguration File
+# The protTrace Configuration File
 For each protTrace run you need to specify a config file that controls the the protTrace workflow. The initial config file is generated when you run the generate_conf.pl script. For subsequent runs you can either edit the config file manually using any text editor, or you re-run the generat_conf.pl script using the option //-update//.
 ## General options
   * **species** [Five Letter Abbreviation] - Default YEAST
