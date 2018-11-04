@@ -3,9 +3,13 @@ When working with orthologs from the OMA database, 2 files have to be downloaded
 
 Always check for the latest versions at http://omabrowser.org/oma/current/. Once downloaded, do the following:
   * unzip the oma groups file 
-   ```gunzip oma-groups.txt.gz```
+   ```
+   gunzip oma-groups.txt.gz
+   ```
   * unzip the fasta file 
-   ```gunzip oma-seqs.fa.gz```
+   ```
+   gunzip oma-seqs.fa.gz
+   ```
   * Convert Multi-line fasta to single-line fasta
    ```awk
 awk '/^>/ {printf("\n%s\n",$0);next; } { printf("%s",$0);} END
