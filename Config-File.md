@@ -1,8 +1,11 @@
-# The protTrace configuration file
+# Table of Contents
+  * [The proteTrace Configuration File](#the-prottrace-configuration-file)
+     * [Genral Options](#general-options)
+# The protTrace cCnfiguration File
 For each protTrace run you need to specify a config file that controls the the protTrace workflow. The initial config file is generated when you run the generate_conf.pl script. For subsequent runs you can either edit the config file manually using any text editor, or you re-run the generat_conf.pl script using the option //-update//.
 ## General options
   * **species** [Five Letter Abbreviation] - Default YEAST
-     * Use this option to specify the seed species, i.e. the species your protein of interest was derived from. Currently, we are only supporting species abbreviations as they are used by [[https://omabrowser.org|OMA]]. If you are unsure how to abbreviate your species, take a look at the [[https://omabrowser.org/All/oma-species.txt|species information provided online by OMA]].
+     * Use this option to specify the seed species, i.e. the species your protein of interest was derived from. Currently, we are only supporting species abbreviations as they are used by [OMA](https://omabrowser.org). If you are unsure how to abbreviate your species, take a look at the [species information provided online by OMA](https://omabrowser.org/All/oma-species.txt).
   * **nr_of_processors** [INT] - Default 1
     * The number of processors to be used by protTrace
   * **delete_temporary_files** [YES|NO] - Default YES
@@ -10,7 +13,7 @@ For each protTrace run you need to specify a config file that controls the the p
   * **reuse_cache** [YES|NO] - Default NO
     * If set to YES, protTrace will use pre-existing information present in the cache and output directories. NOTE: This information will be used without further check for sanity. If unsure, choose 'NO'.
   * **map_traceability_tree** [YES|NO] - Default NO
-    * Selecting this option will invoke [[http://tree.bio.ed.ac.uk/software/figtree/|FigTree]] to colorize a taxonomy tree according to the traceability values of the seed protein in the corresponding species
+    * Selecting this option will colorize a taxonomy tree according to the traceability values of the seed protein in the corresponding species. In additon, a mapping file be generated that specifies the traceability index for the seed protein in each species.
 
 ===== Preprocessing ======
 A series of events occur in preprocessing step
@@ -34,13 +37,13 @@ The following parameters are the main switches controlling the first step in the
 ==== Advanced Preprocessing ====
 With the help of the following options you can fine-tune the behaviour of protTrace during the preprocessing step.
   * **run_hamstr** [YES|NO] - Default NO
-    * set to 'YES' when you want to extend the pre-computed orthologous groups with HaMStR. Requires a fully functional installation of the [[https://github.com/BIONF/HaMStR|HaMStR]] package. See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
+    * set to 'YES' when you want to extend the pre-computed orthologous groups with HaMStR. Requires a fully functional installation of the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
   * **run_hamstrOneSeq** [YES|NO] - Default NO
-    * set to 'YES' when you want to use HaMStR-OneSeq for compiling the orthologous group for the seed protein on the fly instead of using pre-computed orthologous groups. Requires a fully functional installation of the [[https://github.com/BIONF/HaMStR|HaMStR]] package. See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
+    * set to 'YES' when you want to use HaMStR-OneSeq for compiling the orthologous group for the seed protein on the fly instead of using pre-computed orthologous groups. Requires a fully functional installation of the the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
   * **include_paralogs** [YES|NO] - Default NO
     * Set to 'YES' to include inparalogs in the analysis
   * **fas_score** [YES|NO] - Default NO (STILL EXPERIMENTAL)
-    * Set to 'YES' to activate the computation of the feature architecture similarity between the seed protein and of its ortholog. Requires a fully functional installation of the [[https://github.com/BIONF/HaMStR|HaMStR]] package. See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
+    * Set to 'YES' to activate the computation of the feature architecture similarity between the seed protein and of its ortholog. Requires a fully functional installation of the the [HaMStR Package](https://github.com/BIONF/HaMStR). See [[projects:prottrace:options:hamstr|HERE]] for the an overview of how to setup HaMStR
 ===== Scaling Factor =====
   * **calculate_scaling_factor** [YES|NO] - Default YES
     * Set to 'YES' to compute the relative substition rate of the seed protein by comparing the pairwise distances of the orthologs to the pairwise distances of the corresponding species. 
