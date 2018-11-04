@@ -3,28 +3,28 @@ For each protTrace run you need to specify a config file that controls the the p
 ## General options
   * **species** [Five Letter Abbreviation] - Default YEAST
      * Use this option to specify the seed species, i.e. the species your protein of interest was derived from. Currently, we are only supporting species abbreviations as they are used by [[https://omabrowser.org|OMA]]. If you are unsure how to abbreviate your species, take a look at the [[https://omabrowser.org/All/oma-species.txt|species information provided online by OMA]].
-  - **nr_of_processors** [INT] - Default 1
+  * **nr_of_processors** [INT] - Default 1
     * The number of processors to be used by protTrace
-  - **delete_temporary_files** [YES|NO] - Default YES
+  * **delete_temporary_files** [YES|NO] - Default YES
     * This option cleans all the temporary files produced by protTrace. It is highly recommended to use this option.
-  - **reuse_cache** [YES|NO] - Default NO
+  * **reuse_cache** [YES|NO] - Default NO
     * If set to YES, protTrace will use pre-existing information present in the cache and output directories. NOTE: This information will be used without further check for sanity. If unsure, choose 'NO'.
-  - **map_traceability_tree** [YES|NO] - Default NO
+  * **map_traceability_tree** [YES|NO] - Default NO
     * Selecting this option will invoke [[http://tree.bio.ed.ac.uk/software/figtree/|FigTree]] to colorize a taxonomy tree according to the traceability values of the seed protein in the corresponding species
 
 ===== Preprocessing ======
 A series of events occur in preprocessing step
-  - Preparation of BLAST directory for subsequent traceability calculations
-  - Compilation of orthologs (Default: OMA)
-  - Multiple sequence alignment of orthologoys sequences (MAFFT_LINSI)
-  - Sequence tree reconstruction (IQ-TREE)
-  - Scaling factor (k) calculation
-  - Insertion / deletion (indel) rates calculation (IQ-TREE)
-  - Preparation of the input parameter XML file for REvolver simulations
-  - OPTIONALLY: Feature architecture similarity (FAS) score computation between seed protein and ortholog. This requires the installation of the HaMStR package
+  * Preparation of BLAST directory for subsequent traceability calculations
+  * Compilation of orthologs (Default: OMA)
+  * Multiple sequence alignment of orthologoys sequences (MAFFT_LINSI)
+  * Sequence tree reconstruction (IQ-TREE)
+  * Scaling factor (k) calculation
+  * Insertion / deletion (indel) rates calculation (IQ-TREE)
+  * Preparation of the input parameter XML file for REvolver simulations
+  * OPTIONALLY: Feature architecture similarity (FAS) score computation between seed protein and ortholog. This requires the installation of the HaMStR package
 ==== Basic preprocessing ====
 The following parameters are the main switches controlling the first step in the protTrace workflow.
-  - **preprocessing** [YES|NO] - Default YES
+  * **preprocessing** [YES|NO] - Default YES
     * specifies whether the preprocessing procedure is performed
   - **orthologs_prediction** [YES|NO] - Default YES
     * specifies whether you want protTrace to compile orthologs to the seed protein. When choosing 'NO' you will have to specify a file with an existing orthologous group. Details about how to format the corresponding custom ortholog files are provided [[projects:prottrace:options:general:custom_orthologs|HERE]]. 
