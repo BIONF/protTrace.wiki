@@ -60,8 +60,8 @@ Before installing protTrace, prepare the environment by installing the necessary
 ### protTrace
 
 Use the following steps to create a standard instance of ''protTrace''  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
-# Change to a directory where you want the ProtTrace package to be installed
-# clone the git repository by typing
+1. Change to a directory where you want the ProtTrace package to be installed
+2. clone the git repository by typing
 
 <code>
  git clone https://github.com/BIONF/protTrace.git
@@ -87,11 +87,11 @@ perl ./bin/create_config.pl -name=prog.config -getPfam -getOma
 
 The script will perform the following steps:
 
-# Check for the software dependencies. If you installed a software in a non-standard path, you can enter the corresponding path interactively.
-# Update all paths in the config file prog.config
-# offers you the option to set run parameters interactively
-# print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script ''create_conf.pl'' from, and it will have the name you provided in the comman call using the option '''''-name'''''.
-# download orthologous group assignment from the OMA database together with the corresponding sequences (option '''''-oma'''''). In addition, the Pfam-A database will be downloaded (option -Pfam). The data will be placed into the directory ''protTrace/used_files'', and the corresponding paths in the config file.
+1. Check for the software dependencies. If you installed a software in a non-standard path, you can enter the corresponding path interactively.
+2. Update all paths in the config file prog.config
+3. offers you the option to set run parameters interactively
+4. print out a config file that controls the protTrace run. You will find this config file in the same dirctory you started the script ''create_conf.pl'' from, and it will have the name you provided in the comman call using the option '''''-name'''''.
+5. download orthologous group assignment from the OMA database together with the corresponding sequences (option '''''-oma'''''). In addition, the Pfam-A database will be downloaded (option -Pfam). The data will be placed into the directory ''protTrace/used_files'', and the corresponding paths in the config file.
 
 If all tests succeeded, protTrace will be ready to run. In case, a problem occurs, it will be printed to the screen. On top of this, a log file will be generated.
 
@@ -122,20 +122,20 @@ create_conf.pl -name=YourConfigFile -update
 </code>
 
 The script will then guide you through the update procedure. 
-# In brief, there are seven main parameter classes controlling different steps of the analysis:
-** [0] - [[:projects:prottrace:options:general|General Options]]
-** [1] - [[:projects:prottrace:options:general#preprocessing|Preprocessing Settings]]
-** [2] - [[:projects:prottrace:options:general#advanced_preprocessing|Advanced Preprocessing Settings]]
-** [3] - [[:projects:prottrace:options:general#scaling_factor|Scaling factors]]
-** [4] - [[:projects:prottrace:options:general#indel_parameter|Indel parameter]]
-** [5] - [[:projects:prottrace:options:general#traceability_calculation|Traceability calculation]]
-** [6] - [[:projects:prottrace:options:general#program_paths|Program paths]]
-** [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
-# You can select one to several of the main classes, by
-** providing the corresponding numbers, each separated by a comma
-** providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. '''Note:'''  If you selected more than one main parameter class, the script will ask you first '''for each'''  class which parameters you want to set.
-# As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
-# Once all parameters have been set, the config file will be saved and is ready to use.
+1. In brief, there are seven main parameter classes controlling different steps of the analysis:
+* [0] - [[:projects:prottrace:options:general|General Options]]
+* [1] - [[:projects:prottrace:options:general#preprocessing|Preprocessing Settings]]
+* [2] - [[:projects:prottrace:options:general#advanced_preprocessing|Advanced Preprocessing Settings]]
+* [3] - [[:projects:prottrace:options:general#scaling_factor|Scaling factors]]
+* [4] - [[:projects:prottrace:options:general#indel_parameter|Indel parameter]]
+* [5] - [[:projects:prottrace:options:general#traceability_calculation|Traceability calculation]]
+* [6] - [[:projects:prottrace:options:general#program_paths|Program paths]]
+* [7] - [[:projects:prottrace:options:general#path_to_files|Paths to files]]
+2. You can select one to several of the main classes, by
+* providing the corresponding numbers, each separated by a comma
+* providing a range, e.g. 1-7 will select all classesOnce the main classes have been selected, the script will then ask you to select the parameter(s) you want to update. '''Note:'''  If you selected more than one main parameter class, the script will ask you first '''for each'''  class which parameters you want to set.
+3. As a last step, the script will ask you to enter your values for the selected parameters. For each parameter it provides you with the current setting, and the default value (if existent), or a brief description of what to enter.
+4. Once all parameters have been set, the config file will be saved and is ready to use.
 
 **[[:projects:prottrace:options:configure|See the following code as an example]]**
 
@@ -147,8 +147,8 @@ Once you have completed all installation steps and did run the configuration scr
 
 The most convenient way of starting a protTrace analysis is to provide the program an OMA sequence id. The file test.id contains the OMA id [[https://omabrowser.org/oma/info/YEAST05874/|YEAST05874]]. To start a traceability analysis with this sequence, run protTrace as following:
 
-# check in your protTrace config file that the parameter '''''species'''''  is set to '''''YEAST''''' . For the next step, we assume that a config file '''''prot.config'''''  is located in the directory '''''toy_example''''' . 
-# change into the directory '''''toy_example'''''  and run protTrace by issuing the following command
+1. check in your protTrace config file that the parameter '''''species'''''  is set to '''''YEAST''''' . For the next step, we assume that a config file '''''prot.config'''''  is located in the directory '''''toy_example''''' . 
+2. change into the directory '''''toy_example'''''  and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -i test.id -c prot.config
@@ -160,8 +160,8 @@ Click {{:projects:prottrace:test.id.output.pdf|HERE}}  to access a summary of th
 
 Optionally, you can start protTrace using a protein sequence in FASTA format as the seed. The file test.fa contains the protein sequence of the human protein ZNT3. protTrace will then, as its first step, use a BLAST search to identify the corresponding OMA identifier for this sequence. To start a traceability analysis with this sequence, run protTrace as following:
 
-# check in your protTrace config file that the parameter '''''species'''''  is set to '''''HUMAN'''''. For the next step, we assume that a config file '''''prot2.config'''''  is located in the directory '''''toy_example'''''.
-# change into the directory '''''toy_example''''' and run protTrace by issuing the following command
+1. check in your protTrace config file that the parameter '''''species'''''  is set to '''''HUMAN'''''. For the next step, we assume that a config file '''''prot2.config'''''  is located in the directory '''''toy_example'''''.
+2. change into the directory '''''toy_example''''' and run protTrace by issuing the following command
 
 <code>
 ../bin/protTrace.py -f test.fasta -c prot2.config
