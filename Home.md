@@ -2,16 +2,16 @@
 ## Synopsis
 ProtTrace is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. By doing so, it helps to differentiate between the true absence of an ortholog in a given species, and its non-detection due to a limited search sensitivity. Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
 1. Compilation of an orthologous group for the seed protein
-1.1. Standard: Querying existing ortholog collections (we use [https://omabrowser.org/oma/home/ OMA groups] as a default)
-1.2. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [https://github.com/BIONF/HaMStR HaMStR OneSeq]
-2. Search for [http://pfam.xfam.org/ Pfam domains] in the seed protein's sequence. This analysis requires a local installation of the [ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/ Pfam database], and of the [http://hmmer.org/download.html HMMER package]. **Note**, his information is later used for inferring [https://www.ncbi.nlm.nih.gov/pubmed/22383532 position-specific constraints on the evolutionary process].
-3. Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [http://www.iqtree.org/ IQ-TREE] to co,mpute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
+1.1. Standard: Querying existing ortholog collections (we use [OMA groups](https://omabrowser.org/oma/home/) as a default)
+1.2. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [HaMStR OneSeq](https://github.com/BIONF/HaMStR) 
+2. Search for [Pfam domains](http://pfam.xfam.org/)  in the seed protein's sequence. This analysis requires a local installation of the [Pfam database](ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/), and of the [HMMER package](http://hmmer.org/download.html). **Note**, his information is later used for inferring [position-specific constraints on the evolutionary process](https://www.ncbi.nlm.nih.gov/pubmed/22383532).
+3. Inference of the seed proteins' evolutionary parameters. Here, ProtTrace uses first [IQ-TREE](http://www.iqtree.org/) to compute both the pair-wise Maximum Likelihood distances between the orthologs in the training data with, and a maximum likelihood sequence tree. Using this information, the protTrace then determins the following paramter:
 3.1. Rate of insertions and deletions
 3.2. length distribution of insertions and deletions
 3.3. Substitution rate scaling factor &kappa;
-4. Simulation of the seed protein with [https://www.ncbi.nlm.nih.gov/pubmed/22383532 REvolver] and determining the traceability curve
+4. Simulation of the seed protein with [REvolver](https://www.ncbi.nlm.nih.gov/pubmed/22383532) and determining the traceability curve
 4.1. Evolutionary sequence change is simulated in steps of 0.1 substitutions per site up to a total distance of 7.5 substitutions per site.
-4.2. Subsequent to each simulation step, the simulated sequence is used as a query in a [ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ BlastP search] against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
+4.2. Subsequent to each simulation step, the simulated sequence is used as a query in a [BlastP search](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/) against the entire gene set of the seed species. This step serves to assess whether there is still a significant local sequence similarity between the seed sequence and its evolved instance. The search is a success if the seed protein is among the top five hits.
 4.3. Repeat the steps a) and b) 100 times to achieve for each distance the fraction of successes.
 4.4 Compute the traceability curve
 5. In an optional step, the traceability results can be depicted on a phylogenetic tree.
@@ -20,7 +20,7 @@ The information flow through the program is shown in Figure 1. A high resolution
 
 [[/images/Workflow-ProtTrace.v1.png|My caption]] 
 
-'''Figure 1 - Workflow of the protTrace analysis''' The workflow is distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color.
+**Figure 1 - Workflow of the protTrace analysis** The workflow is distinguished into the categories Parameterization, Traceability calculation, and visualization. Boxes in green denote input files, boxes in orange represent meta-information, which is generated in the course of the analysis, and yellow boxes indicate output files that are generated as a result of an analysis. Arrows represent individual analysis steps, where the arrow style indicates whether the analysis step is obligatory (solid), or optional (dashed). Analysis steps that require the calling of external programs are indicated by the program name next to the corresponding arrow. Obligatory dependencies on 3d party software are represented by bold face black program names, those that are optional are indicated by grey font color.
 
 
 Click :projects:prottrace#overview_of_the_prottrace_output HERE to obtain further information about the various output files.
