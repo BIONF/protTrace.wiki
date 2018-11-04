@@ -59,6 +59,7 @@ The ProtTrace package contains scripts written in different languages. In order 
      1. LWP::Simple
   1. Java v1.7 or higher
   1. R v3 or higher
+  1. [wget](https://www.gnu.org/software/wget/)
 ### Accessory Software
 
 | Program name | Version | Description | Mandatory | BioConda |
