@@ -16,5 +16,7 @@ awk '/^>/ {printf("\n%s\n",$0);next; } { printf("%s",$0);} END
 {printf("\n");}' < oma-seqs.fa > oma-seqs.fa
    ```
   * remove white spaces in the fasta headers 
-   ```sed –i –e ‘s/> />/’ oma-seqs.fa``` 
+   ```
+sed –i –e ‘s/> />/’ oma-seqs.fa
+``` 
 Now, the OMA files are ready to be used with protTrace. Provide the path of these files in the program configuration file under tabs path_oma_group and path_oma_seqs respectively.
