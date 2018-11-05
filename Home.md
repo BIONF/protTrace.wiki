@@ -17,7 +17,9 @@
   * [protTrace Output](#prottrace-output)
     
 ## Synopsis
-ProtTrace is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. By doing so, it helps to differentiate between the true absence of an ortholog in a given species, and its non-detection due to a limited search sensitivity. Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
+*ProtTrace* is a simulation based approach to assess for a protein, the seed, over what evolutionary distances its orthologs can be found by means of sharing a significant sequence similarity. *ProtTrace* determines for the seed protein a *traceability index* (TI) that decreases as a function of evolutionary distance. The TI is defined on the interval [0,1], where a TI of 1 indicates that an ortholog should be readily identifiable, whereas a TI of 0 indicates that an ortholog has likely diverged beyond recognition. Once the TI for a protein in a given species is known, it helps to differentiate between the true absence of an ortholog, and its non-detection due to a limited search sensitivity. In the latter case, an increase of the search sensitivity, e.g. by using pHMM based search methods, on the cost of a reduced specificity, can help to identify highly diverged orthologs. 
+
+Once the user has specified a seed protein whose traceability should be assessed, a standard ProtTrace analysis includes the following steps
   1. Compilation of an orthologous group for the seed protein
      1. Standard: Querying existing ortholog collections (we use [OMA groups](https://omabrowser.org/oma/home/) as a default)
      1. Expert: Compiling a custom ortholog collection, e.g. by running a targeted ortholog search using [HaMStR OneSeq](https://github.com/BIONF/HaMStR) 
