@@ -174,7 +174,7 @@ The most convenient way of starting a protTrace analysis is to provide the progr
 ../bin/protTrace.py -i test.id -c prot.config
 </code>
 
-Click [HERE](images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. The [table below](#prottrace-output) summarizes the main main information that you should find in your output directory upon a successful completion of the protTrace run.
+Click [HERE](images/test.id.output.pdf)  to access a summary of the command line output during the protTrace run. The [table below](#prottrace-output) summarizes the main information that you should find in your output directory upon a successful completion of the protTrace run.
 
 ### Protein Sequence as Input
 
