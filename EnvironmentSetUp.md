@@ -82,7 +82,7 @@ ClobberError: This transaction has incompatible packages due to a shared path.
 packages: defaults::tensorboard-1.7.0-py36hf484d3e_0, defaults::tensorflow-tensorboard-1.5.1-py36hf484d3e_0
 path: 'lib/python3.6/site-packages/tensorboard/plugins/custom_scalar/init.py'
 ```
-If this happens, use the {https://conda.io/docs/commands/conda-clean.html}[clean] function of conda
+If this happens, use the [clean](https://conda.io/docs/commands/conda-clean.html} function of conda
 <code>conda clean --all</code>
 This will remove unused tar-balls and will re-set all the library paths. 
 
