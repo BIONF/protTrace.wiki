@@ -75,5 +75,16 @@ conda install iqtree
      * ```sudo apt install libomp-dev```
   * Either of the two should fix your problem. Of course, you can use any other method to install libomp on your system
 
+### Conda issues
+In rare cases you may see an error message that reads similar to the one shown below
+```
+ClobberError: This transaction has incompatible packages due to a shared path.
+packages: defaults::tensorboard-1.7.0-py36hf484d3e_0, defaults::tensorflow-tensorboard-1.5.1-py36hf484d3e_0
+path: 'lib/python3.6/site-packages/tensorboard/plugins/custom_scalar/init.py'
+```
+If this happens, use the {https://conda.io/docs/commands/conda-clean.html}[clean] function of conda
+<code>conda clean --all</code>
+This will remove unused tar-balls and will re-set all the library paths. 
+
 ### HaMStR (optional)
 ProtTrace allows the use of orthologs predicted with HaMStR. Download the [HaMStR package](https://github.com/BIONF/hamstr|HaMStR) from GitHub and follow the installation instructions. We recommend this step only for more experienced users, and you can add the HaMStR option at any time later.
