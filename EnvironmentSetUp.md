@@ -28,7 +28,7 @@ conda config --add channels bioconda
 ### Create a conda environment for protTrace
 It is sometimes helpful to generate an environment for a software package where all dependencies are installed. In the example code, we name the environment protTrace, but you can use any other name.
 ```
-conda create -name protTrace python=2.7
+conda create --name protTrace python=2.7
 ```
 Once the environment has been created, make sure to activate each time you plan to use protTrace.
 ```
