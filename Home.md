@@ -49,7 +49,7 @@ Click [HERE](#prottrace-output) to obtain further information about the various 
 ProtTrace comes along with the requirements for some [Accessory Software](#accessory_software) that needs to be installed along with the ProtTrace package. Note, this is, in almost all cases, standard software for evolutionary sequence analysis, and we trust that most of this software is installed and executable on your system anyway. If not, please find below a detailed instruction of what software is needed and how to install it. Most of the software is available via the [BIOCONDA](https://bioconda.github.io/|) channel of the [Conda](https://anaconda.org/anaconda/conda) package manager, so installation on Linux and on MacOS is straightforward.
 
 ## Operating System
-ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS. If you are running on Windows, we suggest to install our protTrace Virtual Machine.
+ProtTrace is written in Java and runs platform-independent. However, some accessory software is limited to Linux / MacOS, such that we recommend installing ProtTrace on either Linux or MacOS. If you are running on Windows, we suggest to install our [protTrace Virtual Machine](https://github.com/BIONF/protTrace/wiki/protTrace-VirtualMachine).
 
 ### Programming Languages
 The ProtTrace package contains scripts written in different languages. In order to run ProtTrace you need the following resources:
