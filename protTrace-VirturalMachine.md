@@ -5,6 +5,6 @@ Please find below a step-by-step guide of how to set up this virtual machine.
 
 1. Install the Virtual Box
 
-![Alt Text](images/VM/VM-1.png "Home page of the Virtual Box project")
+![Alt Text](images/VM-1.png "Home page of the Virtual Box project")
 
 **Figure 1** - Homepage of the Virtual Box project at https://virtualbox.org
