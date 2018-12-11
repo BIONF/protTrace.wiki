@@ -8,8 +8,8 @@ Please find below a step-by-step guide of how to set up this virtual machine.
 1. Move to the Download page and download the virtual box that fits your operation system ![Alt Text](images/VM-2.png "Download page of the Virtual Box project")**Figure 2 - Download area of the Virtual Box project**
 1. Follow the installation guide lines to have the Virtual Box software installed on your system. Once this has been accomplished, start the software. You will be presented with something that looks like the following welcome screen ![Alt Text](images/VM-3.png "Download page of the Virtual Box project")**Figure 3 - Start screen of the Virtual Box software on Mac OSX**
 1. Download the virtual machine files from [to be specified]. We over the VM in two flavors:
-  1. protTrace - This VM is ready to go. It has all dependencies installed, and comes equipped with the OMA ortholog groups, the corresponding protein sequences, and a local version of the PFAM database (v32.0). However, the download size of the VM files is about 25 GB in total.
-  2. protTraceLean - This VM contains protTrace together with all dependencies. You will only need to download the OMA ortholog groups, the corresponding protein sequences, and the PFAM database. The download size of the VM files is about 13 GB. 
+   1. protTrace - This VM is ready to go. It has all dependencies installed, and comes equipped with the OMA ortholog groups, the corresponding protein sequences, and a local version of the PFAM database (v32.0). However, the download size of the VM files is about 25 GB in total.
+   1. protTraceLean - This VM contains protTrace together with all dependencies. You will only need to download the OMA ortholog groups, the corresponding protein sequences, and the PFAM database. The download size of the VM files is about 13 GB. 
 ### Adding the VM to your system
 You now have the option to simply add the VM to your system. By doing so, you will not be able to configure the VM yourself.
 1. Choose the option _Add..._ from the _Machine..._ menu ![Alt Text](images/VM-4a.png "Adding the VM")**Figure 4 - Adding the VM to your system**
