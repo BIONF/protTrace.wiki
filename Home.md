@@ -6,10 +6,12 @@
     * [Programming Languages](#programming-languages)
     * [Accessory Software](#accessory-software)
   * [Installation](#installation)
-    * [Setting up the Environment](#setting-up-the-environment)
-    * [Installing protTrace](#installing-prottrace)
-    * [Testing the Installation](#testing-the-installation)
-    * [Accessory Data](#accessory-data)
+    * [Virtual Machine](#protTrace-on-a-Virtual-Machine)
+    * [Standard Installation](#Standard-Installation)
+      * [Setting up the Environment](#setting-up-the-environment)
+      * [Installing protTrace](#installing-prottrace)
+      * [Testing the Installation](#testing-the-installation)
+      * [Accessory Data](#accessory-data)
   * [The Configuration Script](#the-configuration-script)
   * [Test Run](#test-run)
     * [OMA Id as Input](#oma-id-as-input)
@@ -75,8 +77,8 @@ The ProtTrace package contains scripts written in different languages. In order 
 ## Installation
 ### protTrace on a Virtual Machine
 We provide two Virtual Machines running Ubuntu Linux that have protTrace and all dependencies installed. See the [protTrace-VirtualMachine page](https://github.com/BIONF/protTrace/wiki/protTrace-VirtualMachine) for further details.
-### Standard installation on your system
-If you opt for a standard installation of protTrace on your system, please follow the guidelines.
+### Standard Installation
+If you opt for a standard installation of protTrace on your system instead of using the [Virtual Machine](https://github.com/BIONF/protTrace/wiki/protTrace-VirtualMachine) please follow the guidelines below.
  
 #### Setting up the Environment
 Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [LINK](https://github.com/BIONF/protTrace/wiki/EnvironmentSetUp) for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system. Click [HERE](https://github.com/BIONF/protTrace/wiki/SystemBasicSetup) for a more concise guide.
