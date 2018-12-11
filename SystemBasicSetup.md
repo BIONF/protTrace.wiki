@@ -12,7 +12,7 @@ $ bash Anaconda2-5.3.1-Linux-x86_64.sh
 $ conda config --add channels bioconda
 $ source ~/.bashrc
 ````
-## Installing the accessory software using conda
+### Installing the accessory software using conda
 ````
 $ conda install -c cyclus java-jdk
 $ conda install dendropy mafft blast hmmer iqtree
