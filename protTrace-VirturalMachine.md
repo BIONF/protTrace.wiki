@@ -25,8 +25,8 @@ Once you have completed either of the two steps outlined above, you are now read
 ![Alt Text](images/VM-7.png "Setting up the VM")**Figure 8 - Initial configuration of the VM is now complete.** Upon hitting the _start_ button, you can run your machine.
 ## Running the protTrace Virtual Machine
 1. Once you have the VM running, you will be automatically logged in as the user _prottrace_. The **password** for this user, as well as the **root password** is _prottrace_. ![Alt Text](images/VM-8.png "The protTrace VM")**Figure 9 - The VM in action**
-1. The command line ![Alt Text](images/VM-9.png "The terminal in VM")**Figure 9 - Open a terminal in the VM by clicking on the corresponding item.**
-1. Testing the installation and creating the config file ![Alt Text](images/VM-10.png "Creating the protTrace config file")**Figure 9 - Use the script _create_conf.pl to test your installation, and to create the config file for the protTrace run.**
-1. 
+1. The command line ![Alt Text](images/VM-9.png "The terminal in VM")**Figure 10 - Open a terminal in the VM by clicking on the corresponding item.**
+1. Testing the installation and creating the config file ![Alt Text](images/VM-10.png "Creating the protTrace config file")**Figure 11 - Use the script _create_conf.pl to test your installation, and to create the config file for the protTrace run.**
+1. Running protTrace using the example file _test.id_ ![Alt Text](images/VM-11.png "running protTrace")**Figure 12 - The command to run protTrace from the _toy_examples_ directory**
 
 
