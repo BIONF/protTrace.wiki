@@ -10,5 +10,5 @@ Please find below a step-by-step guide of how to set up this virtual machine.
 ## Setting up the protTrace virtual machine
 1. Download the disk image from [to be specified]
 1. Give the VM a name. We suggest _protTrace_ and select _linux_ as the operating system ![Alt Text](images/VM-4.png "Setting up the VM")**Figure 4 - Initial configuration of the VM**
-1. Select ![Alt Text](images/VM-4.png "Setting up the VM")**Figure 4 - Initial configuration of the VM**
+1. Select ![Alt Text](images/VM-5.png "Setting up the VM")**Figure 5 - Initial configuration of the VM**
 
