@@ -32,7 +32,7 @@ Use cpan to install the required perl modules.
 $ sudo cpan install LWP::Simple
 $ sudo cpan install List::Util
 ````
-### 5. RETRIEVING PROTTRACE VIA GIT
+### Retrieving protTrace via GIT
 ````
 $ git clone https://github.com/BIONF/protTrace.git
 ````
