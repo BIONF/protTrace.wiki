@@ -9,6 +9,7 @@ Please find below a step-by-step guide of how to set up this virtual machine.
 1. Follow the installation guide lines to have the Virtual Box software installed on your system. Once this has been accomplished, start the software. You will be presented with something that looks like the following welcome screen ![Alt Text](images/VM-3.png "Download page of the Virtual Box project")**Figure 3 - Start screen of the Virtual Box software on Mac OSX**
 ## Setting up the protTrace virtual machine
 1. Download the disk image from [to be specified]
-1. Give the VM a name. We suggest _protTrace_ and select _linux_ as the operating system ![Alt Text](images/VM-4.png "Setting up the VM")**Figure 4 - Initial configuration of the VM**
-1. Select ![Alt Text](images/VM-5.png "Setting up the VM")**Figure 5 - Initial configuration of the VM**
+1. Give the VM a name. We suggest _protTrace_, select _linux_ as the operating system and hit _Next_![Alt Text](images/VM-4.png "Setting up the VM")**Figure 4 - Initial configuration of the VM: Name of the VM and operating system**
+1. Set the RAM for your VM. In the example we give 2 GB of RAM to our instance ![Alt Text](images/VM-5.png "Setting up the VM")**Figure 5 - Initial configuration of the VM: RAM**
+1. Specify the virtual hard disk for your VM. Use here the file, which you have downloaded from the web site![Alt Text](images/VM-6.png "Setting up the VM")**Figure 6 - Initial configuration of the VM: Virtual Hard Disk**
 
