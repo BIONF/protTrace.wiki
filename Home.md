@@ -74,7 +74,7 @@ The ProtTrace package contains scripts written in different languages. In order 
 
 ## Installation
 ### Setting up the Environment
-Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [LINK](https://github.com/BIONF/protTrace/wiki/EnvironmentSetUp) for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system.
+Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [LINK](https://github.com/BIONF/protTrace/wiki/EnvironmentSetUp) for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system. Click [HERE](https://github.com/BIONF/protTrace/wiki/SystemBasicSetup) for a more concise guide.
 
 ### Installing protTrace
 
