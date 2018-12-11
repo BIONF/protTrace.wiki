@@ -1,7 +1,7 @@
 # ProtTrace - Manual
 ## Table of Contents
   * [Synopsis](#Synopsis)
-  * [System Requirements](#System_Requirements)
+  * [System Requirements](#System-Requirements)
     * [Operating System](#operating-system)
     * [Programming Languages](#programming-languages)
     * [Accessory Software](#accessory-software)
