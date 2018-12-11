@@ -17,7 +17,7 @@ You now have the option to simply add the VM to your system. By doing so, you wi
 
 ### Setting up a new protTrace Virtual Machine
 Alternatively, you can set up a new Virtual Machine and use only the virtual disk distributed by us. By doing so, you have full control over the VM you build.
-1. Give the VM a name. We suggest _protTrace_, select _linux_ as the operating system and hit _Next_![Alt Text](images/VM-4.png "Setting up the VM")**Figure 6 - Initial configuration of the VM: Name of the VM and operating system**
+1. Give the VM a name. We suggest _protTrace_, select _linux_ as the operating system and hit _Continue_![Alt Text](images/VM-4.png "Setting up the VM")**Figure 6 - Initial configuration of the VM: Name of the VM and operating system**
 1. Set the RAM for your VM. In the example we give 2 GB of RAM to our instance ![Alt Text](images/VM-5.png "Setting up the VM")**Figure 7 - Initial configuration of the VM: RAM**
 1. Specify the virtual hard disk for your VM. Use here the file, which you have downloaded from the web site, either _protTraceLean.vdi_ or _protTrace.vdi_. ![Alt Text](images/VM-6.png "Setting up the VM")**Figure 7 - Initial configuration of the VM: Virtual Hard Disk**
 ### Start the virtual machine
