@@ -1,5 +1,5 @@
 # protTrace on a virtual machine
-We have now set up a virtual machine that has protTrace together with all software dependencies pre-installed. The only thing that you will need to do is to install the virtual machine software and you are ready to go. 
+If you don't want to bother installing protTrace with its dependencies on your local machine, you can make use of the protTrace Virtual Machine. The only thing that you will need to do is to install the virtual machine software and you are ready to go. 
 
 Please find below a step-by-step guide of how to set up this virtual machine.
 
@@ -7,7 +7,9 @@ Please find below a step-by-step guide of how to set up this virtual machine.
 1. Open the [Virtual Box Home page](https://virtualbox.org) ![Alt Text](images/VM-1.png "Home page of the Virtual Box project")**Figure 1 - Homepage of the Virtual Box project**
 1. Move to the Download page and download the virtual box that fits your operation system ![Alt Text](images/VM-2.png "Download page of the Virtual Box project")**Figure 2 - Download area of the Virtual Box project**
 1. Follow the installation guide lines to have the Virtual Box software installed on your system. Once this has been accomplished, start the software. You will be presented with something that looks like the following welcome screen ![Alt Text](images/VM-3.png "Download page of the Virtual Box project")**Figure 3 - Start screen of the Virtual Box software on Mac OSX**
-1. Download the virtual machine files from [to be specified]
+1. Download the virtual machine files from [to be specified]. We over the VM in two flavors:
+  1. protTrace - This VM is ready to go. It has all dependencies installed, and comes equipped with the OMA ortholog groups, the corresponding protein sequences, and a local version of the PFAM database (v32.0). However, the download size of the VM files is about 25 GB in total.
+  2. protTraceLean - This VM contains protTrace together with all dependencies. You will only need to download the OMA ortholog groups, the corresponding protein sequences, and the PFAM database. The download size of the VM files is about 13 GB. 
 ### Adding the VM to your system
 You now have the option to simply add the VM to your system. By doing so, you will not be able to configure the VM yourself.
 1. Choose the option _Add..._ from the _Machine..._ menu ![Alt Text](images/VM-4a.png "Adding the VM")**Figure 4 - Adding the VM to your system**
@@ -22,5 +24,9 @@ Alternatively, you can set up a new Virtual Machine and use only the virtual dis
 Once you have completed either of the two steps outlined above, you are now ready to start your VM
 ![Alt Text](images/VM-7.png "Setting up the VM")**Figure 8 - Initial configuration of the VM is now complete.** Upon hitting the _start_ button, you can run your machine.
 ## Running the protTrace Virtual Machine
+1. Once you have the VM running, you will be automatically logged in as the user _prottrace_. The **password** for this user, as well as the **root password** is _prottrace_. ![Alt Text](images/VM-8.png "The protTrace VM")**Figure 9 - The VM in action**
+1. The command line ![Alt Text](images/VM-9.png "The terminal in VM")**Figure 9 - Open a terminal in the VM by clicking on the corresponding item.**
+1. Testing the installation and creating the config file ![Alt Text](images/VM-10.png "Creating the protTrace config file")**Figure 9 - Use the script _create_conf.pl to test your installation, and to create the config file for the protTrace run.**
+1. 
 
 
