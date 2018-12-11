@@ -4,7 +4,7 @@ To install protTrace with all its dependencies, you will require a number of bas
 ### Installation under linux
 To install protTrace including all dependencies on a freshly set up 64 bit linux system follow the steps below. We assume that you have root privileges on your system.
 
-#### 1. INSTALLING ANACONDA
+### 1. INSTALLING ANACONDA
 Download anaconda version 2.7 from https://www.anaconda.com/download
 Install anaconda by running the the installer script. Move to the directory to which you downloaded the anaconda distribution
 ````
@@ -12,7 +12,7 @@ $ bash Anaconda2-5.3.1-Linux-x86_64.sh
 $ conda config --add channels bioconda
 $ source ~/.bashrc
 ````
-### 2. INSTALLING THE ACCESSORY SOFTWARE VIA CONDA
+## 2. INSTALLING THE ACCESSORY SOFTWARE VIA CONDA
 ````
 $ conda install -c cyclus java-jdk
 $ conda install dendropy mafft blast hmmer iqtree
