@@ -73,10 +73,15 @@ The ProtTrace package contains scripts written in different languages. In order 
 |[HaMStR OneSeq](https://github.com/BIONF/hamstr)|v1 or higher|targeted ortholog search|no|no|
 
 ## Installation
-### Setting up the Environment
+### protTrace on a Virtual Machine
+We provide two Virtual Machines running Ubuntu Linux that have protTrace and all dependencies installed. See the [protTrace-VirtualMachine page](https://github.com/BIONF/protTrace/wiki/protTrace-VirtualMachine) for further details.
+### Standard installation on your system
+If you opt for a standard installation of protTrace on your system, please follow the guidelines.
+ 
+#### Setting up the Environment
 Before installing protTrace, prepare the environment by installing the necessary software dependencies. Click this [LINK](https://github.com/BIONF/protTrace/wiki/EnvironmentSetUp) for a detailed instruction of how to set up the environment using the  [Conda](https://conda.io/docs/) package management system. Click [HERE](https://github.com/BIONF/protTrace/wiki/SystemBasicSetup) for a more concise guide.
 
-### Installing protTrace
+#### Installing protTrace
 
 Use the following steps to create a standard instance of *protTrace*  on your computer. Note, the standard installation works only with pre-existing ortholog assignments and does not use the HaMStR package.
   1. Install all protTrace dependencies
@@ -89,7 +94,7 @@ Use the following steps to create a standard instance of *protTrace*  on your co
 
 This installs all the programs in the directory from which you issued the command.
 
-### Testing the Installation
+#### Testing the Installation
 
 Change to the *protTrace*  directory and run the script *create_conf.pl*. This will test for the existence of all software dependencies, and optionally can download the necessary data from the [OMA web pages](https://omabrowser.org) and from  [Pfam](https://pfam.xfam.org)
 
@@ -117,7 +122,7 @@ If all tests succeeded, protTrace will be ready to run. In case, a problem occur
 
 ### Accessory Data
 
-protTrace requires, by default, orthologous groups assigned by  [https://omabrowser.org OMA]  together with the protein sequences in [Fasta](https://en.wikipedia.org/wiki/FASTA) format, and the [Pfam database](https://pfam.xfam.org).
+protTrace requires, by default, orthologous groups assigned by [https://omabrowser.org OMA] together with the protein sequences in [Fasta](https://en.wikipedia.org/wiki/FASTA) format, and the [Pfam database](https://pfam.xfam.org).
   * If you have this information already available at you computer, specify the corresponding paths in the protTrace configuration file, either by manually editing the config file, or by running the configuration script *create_conf.pl*. Make sure that the protein sequences are formatted such that each sequence extends only over one line. See [HERE](https://github.com/BIONF/protTrace/wiki/PreparingOMA) for details about downloading and preparing the OMA ortholog assignments.
   * If you are unsure whether or not these files exist on your computer, use the configuration script *create_conf.pl*  provided in the *bin*  directory for downloading and reformatting the files. Use the options
 
