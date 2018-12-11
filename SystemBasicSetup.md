@@ -40,5 +40,5 @@ Once this step has been accomplished, you can continue configuring protTrace
 
 ## Installation under Mac OS
 All programs should be distributed with the [Xcode package](https://www.youtube.com/watch?v=g-Lsk7ypjDI)
-## Installing missing perl modules
+### Installing missing perl modules
 Use the the command _cpan_ for this purpose (see above)
