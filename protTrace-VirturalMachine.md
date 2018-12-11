@@ -6,5 +6,6 @@ Please find below a step-by-step guide of how to set up this virtual machine.
 ## Install the Virtual Box 
 1. Open the [Virtual Box Home page](https://virtualbox.org) ![Alt Text](images/VM-1.png "Home page of the Virtual Box project")**Figure 1 - Homepage of the Virtual Box project**
 1. Move to the Download page and download the VM that fits your operation system ![Alt Text](images/VM-2.png "Download page of the Virtual Box project")**Figure 2** - Download area of the Virtual Box project
-1. Follow the installation guide lines to have the Virtual Box software installed on your system. Once this has been accomplished, start the software. You will be presented with something that looks like the following welcome screen ![Alt Text](images/VM-3.png "Download page of the Virtual Box project")**Figure 3 - Start screen of the Virtual Box software on Mac OSX
+1. Follow the installation guide lines to have the Virtual Box software installed on your system. Once this has been accomplished, start the software. You will be presented with something that looks like the following welcome screen ![Alt Text](images/VM-3.png "Download page of the Virtual Box project")**Figure 3 - Start screen of the Virtual Box software on Mac OSX**
+## Setting up the protTrace virtual machine
 
