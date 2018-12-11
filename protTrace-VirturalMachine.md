@@ -4,3 +4,4 @@ We have now set up a virtual machine that has protTrace together with all softwa
 Please find below a step-by-step guide of how to set up this virtual machine.
 
 1. Install the Virtual Box
+![Alt Text](images/VM/VM-1.png "Home page of the Virtual Box project")
