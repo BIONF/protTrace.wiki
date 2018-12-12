@@ -16,8 +16,14 @@ If you don't want to bother installing protTrace with its dependencies on your l
 1. Follow the installation guide lines to have the Virtual Box software installed on your system. Once this has been accomplished, start the software. You will be presented with something that looks like the following welcome screen ![Alt Text](images/VM-3.png "Download page of the Virtual Box project")**Figure 3 - Start screen of the Virtual Box software on Mac OSX**
 ## Download VM files
 Currently, we offer the protTrace VM in two flavors:
-   1. **protTrace** - This VM is ready to go. It has all dependencies installed, and comes equipped with the OMA ortholog groups, the corresponding protein sequences, and a local version of the PFAM database (v32.0). Note, the total download size of the VM files is **14 GB**. Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/VM/protTrace.tar.gz). Once the download has completed, unpack and decompress the tar archive, e.g. by typing ````tar -xzf protTrace.tar.gz````
-   1. **protTraceLean** - This VM contains protTrace together with all dependencies. You will only need to download the OMA ortholog groups, the corresponding protein sequences, and the PFAM database. The download size of the VM files is about 6 GB. Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/VM/protTraceLean.tar.gz). Once the download has completed, unpack and decompress the tar archive, e.g. by typing ````tar -xzf protTraceLean.tar.gz````
+   1. **protTrace**
+      * This VM is ready to go. It has all dependencies installed, and comes equipped with the OMA ortholog groups, the corresponding protein sequences, and a local version of the PFAM database (v32.0). Note, the total download size of the VM files is **14 GB**. 
+      * Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTrace.tar.gz). Alternatively, use wget ````wget https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTrace.tar.gz````
+      * Once the download has completed, unpack and decompress the tar archive, e.g. by typing ````tar -xzf protTrace.tar.gz````
+   1. **protTraceLean**
+      * This VM contains protTrace together with all dependencies. You will only need to download the OMA ortholog groups, the corresponding protein sequences, and the PFAM database. The download size of the VM files is about 6 GB. 
+      * Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTraceLean.tar.gz).  Alternatively, use wget ````wget https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTraceLean.tar.gz````
+      * Once the download has completed, unpack and decompress the tar archive, e.g. by typing ````tar -xzf protTraceLean.tar.gz````
 ## Setting up protTrace VM
 ### Adding the VM to your system
 You now have the option to simply add the VM to your system. By doing so, you will not be able to configure the VM yourself.
