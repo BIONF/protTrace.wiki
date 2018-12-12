@@ -40,9 +40,9 @@ Alternatively, you can set up a new Virtual Machine and use only the virtual dis
 Once you have completed either of the two steps outlined above, you are now ready to start your VM
 ![Alt Text](images/VM-7.png "Setting up the VM")**Figure 8 - Initial configuration of the VM is now complete.** Upon hitting the _start_ button, you can start your machine.
 ### VM Login
-**User name:** prottrace
-**User password:** prottrace
-**root password:** prottrace
+* **User name:** prottrace
+* **User password:** prottrace
+* **root password:** prottrace
 1. Upon startup of Linux in the VM, you will be automatically logged in as the user _prottrace_. ![Alt Text](images/VM-8.png "The protTrace VM")**Figure 9 - The VM in action**
 1. The command line ![Alt Text](images/VM-9.png "The terminal in VM")**Figure 10 - Open a terminal in the VM by clicking on the corresponding item.**
 ### Running protTrace
