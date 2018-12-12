@@ -1,7 +1,7 @@
 If you don't want to bother installing protTrace with its dependencies on your local machine, you can make use of the protTrace Virtual Machine. The only thing that you will need to do is to install the virtual machine software and you are ready to go. 
 
 # Table of Contents
-* [Installing the Virtual Machine(#Install-the-Virtual-Box)
+* [Installing the Virtual Machine](#Install-the-Virtual-Box)
 * [Download VM files](#Download-VM-files)
 * [Setting up protTrace VM](#Setting-up-protTrace-VM)
   * [Adding the VM to your system](#Adding-the-VM-to-your-system)
