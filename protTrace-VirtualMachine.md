@@ -18,11 +18,11 @@ If you don't want to bother installing protTrace with its dependencies on your l
 Currently, we offer the protTrace VM in two flavors:
    1. **protTrace**
       * This VM is ready to go. It has all dependencies installed, and comes equipped with the OMA ortholog groups, the corresponding protein sequences, and a local version of the PFAM database (v32.0). Note, the total download size of the VM files is **14 GB**. 
-      * Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTrace.tar.gz). Alternatively, you can use  [wget](https://www.geeksforgeeks.org/wget-command-linuxunix/)\\ ````wget https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTrace.tar.gz````
+      * Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTrace.tar.gz). Alternatively, you can use  [wget](https://www.geeksforgeeks.org/wget-command-linuxunix/) \\ ````wget https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTrace.tar.gz````
       * Once the download has completed, unpack and decompress the tar archive, e.g. by typing ````tar -xzf protTrace.tar.gz````
    1. **protTraceLean**
       * This VM contains protTrace together with all dependencies. You will only need to download the OMA ortholog groups, the corresponding protein sequences, and the PFAM database. The download size of the VM files is about 6 GB. 
-      * Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTraceLean.tar.gz).  Alternatively, you can use [wget](https://www.geeksforgeeks.org/wget-command-linuxunix/)\\ ````wget https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTraceLean.tar.gz````
+      * Click [HERE to start the download](https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTraceLean.tar.gz).  Alternatively, you can use [wget](https://www.geeksforgeeks.org/wget-command-linuxunix/) \\ ````wget https://applbio.biologie.uni-frankfurt.de/download/protTrace-VM/protTraceLean.tar.gz````
       * Once the download has completed, unpack and decompress the tar archive, e.g. by typing ````tar -xzf protTraceLean.tar.gz````
 ## Setting up protTrace VM
 ### Adding the VM to your system
