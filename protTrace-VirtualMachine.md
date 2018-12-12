@@ -46,7 +46,9 @@ Once you have completed either of the two steps outlined above, you are now read
 1. Upon startup of Linux in the VM, you will be automatically logged in as the user _prottrace_. ![Alt Text](images/VM-8.png "The protTrace VM")**Figure 9 - The VM in action**
 1. The command line ![Alt Text](images/VM-9.png "The terminal in VM")**Figure 10 - Open a terminal in the VM by clicking on the terminal icon.**
 ### Running protTrace
-1. Testing the installation and creating the config file ![Alt Text](images/VM-10.png "Creating the protTrace config file")**Figure 11 - Use the script _create_conf.pl_ to test your installation, and to create the config file for the protTrace run.**
+1. Testing the installation and creating the config file. 
+   1. If you have downloaded the protTrace VM, issue the following command from within the protTrace directory: ````perl bin/create_conf.pl -name=prog.config````. 
+   1. If you have downloaded the protTraceLean VM, then you will have to download the OMA ortholog groups and the Pfam database prior to using protTrace. Isssue the following command from within the protTrace directory: ````perl bin/create_conf.pl -name=prog.config -getOMA -getPfam  ![Alt Text](images/VM-10.png "Creating the protTrace config file")**Figure 11 - Use the script _create_conf.pl_ to test your installation, and to create the config file for the protTrace run.**
 1. Running protTrace using the example file _test.id_ ![Alt Text](images/VM-11.png "running protTrace")**Figure 12 - The command to run protTrace from the _toy_examples_ directory.** The output will be stored in the Output directory one level above.
 
 
